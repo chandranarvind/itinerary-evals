@@ -5,6 +5,7 @@ import logging
 import os
 import random
 import time
+import unicodedata
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -109,6 +110,63 @@ def _parse_json_object(text):
     return {"error": "unparseable", "raw": text}
 
 
+def _fold_exact(text):
+    """Case- and accent-insensitive form of a name. Punctuation stays."""
+    decomposed = unicodedata.normalize("NFKD", "" if text is None else str(text))
+    without_marks = "".join(ch for ch in decomposed if not unicodedata.combining(ch))
+    return without_marks.casefold().strip()
+
+
+def validate_inventory_ids(output, inventory, city):
+    """Repair a hotel or attraction id when the name matches the catalogue exactly.
+
+    A wrong or missing id is replaced only when exactly one catalogue row of the
+    same kind in this city has that name. Anything else is left for the checks.
+    """
+    if not isinstance(output, dict) or not isinstance(output.get("days"), list):
+        return output
+    block = inventory.get(city) if isinstance(inventory, dict) else None
+    block = block if isinstance(block, dict) else {}
+    rows_by_kind = {"hotel": [], "attraction": []}
+    for kind, key in (("hotel", "hotels"), ("attraction", "attractions")):
+        for row in block.get(key) or []:
+            if isinstance(row, dict) and row.get("id"):
+                rows_by_kind[kind].append(row)
+    valid_ids = {kind: {row["id"] for row in rows} for kind, rows in rows_by_kind.items()}
+    repairs = []
+    for day in output["days"]:
+        if not isinstance(day, dict) or not isinstance(day.get("items"), list):
+            continue
+        for item in day["items"]:
+            if not isinstance(item, dict):
+                continue
+            kind = str(item.get("type") or "").casefold()
+            if kind not in rows_by_kind:
+                continue
+            current = item.get("inventory_id")
+            if current in valid_ids[kind]:
+                continue
+            folded = _fold_exact(item.get("name"))
+            if not folded:
+                continue
+            matches = [
+                row for row in rows_by_kind[kind] if _fold_exact(row.get("name")) == folded
+            ]
+            if len(matches) != 1:
+                continue
+            new_id = matches[0]["id"]
+            if new_id == current:
+                continue
+            name = item.get("name")
+            item["inventory_id"] = new_id
+            repair = {"item": name, "from": current, "to": new_id}
+            repairs.append(repair)
+            logger.info("repaired inventory id for %s: %s -> %s", name, current, new_id)
+    if repairs:
+        output.setdefault("_id_repairs", []).extend(repairs)
+    return output
+
+
 def _status_code(exc):
     code = getattr(exc, "status_code", None)
     if isinstance(code, int):
@@ -157,9 +215,9 @@ def _sleep_before_retry(attempt, status):
 def generate_itinerary(persona, inventory, langfuse_prompt=None):
     """Plan one trip. Root observation input is the request and constraints only.
 
-    When PROMPT_LABEL is set, that Langfuse prompt's text is the system message
-    and its config inventory_mode selects the catalogue. Otherwise the built-in
-    system prompt and a shortlist of 8 are used.
+    PROMPT_LABEL selects the Langfuse prompt (default production). Its text is
+    the system message and its config inventory_mode selects the catalogue.
+    The built-in prompt is used only when Langfuse cannot be reached.
     """
     get_client().update_current_span(
         input={
@@ -168,12 +226,18 @@ def generate_itinerary(persona, inventory, langfuse_prompt=None):
         }
     )
 
-    label = os.environ.get("PROMPT_LABEL")
-    if langfuse_prompt is None and label:
-        langfuse_prompt = get_client().get_prompt("itinerary-generator", label=label)
+    if langfuse_prompt is None:
+        try:
+            langfuse_prompt = get_client().get_prompt(
+                "itinerary-generator",
+                label=os.getenv("PROMPT_LABEL", "production"),
+            )
+        except Exception:
+            logger.warning("USING BUILT-IN FALLBACK PROMPT")
+            langfuse_prompt = None
 
     city = persona["city"]
-    if label and langfuse_prompt is not None:
+    if langfuse_prompt is not None:
         system = langfuse_prompt.prompt
         if not isinstance(system, str):
             system = langfuse_prompt.compile()
@@ -212,4 +276,5 @@ def generate_itinerary(persona, inventory, langfuse_prompt=None):
     if langfuse_prompt is not None:
         request["langfuse_prompt"] = langfuse_prompt
     completion = _complete(request)
-    return _parse_json_object(completion.choices[0].message.content)
+    parsed = _parse_json_object(completion.choices[0].message.content)
+    return validate_inventory_ids(parsed, inventory, city)
