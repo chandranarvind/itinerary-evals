@@ -25,15 +25,33 @@ def _metadata(persona):
     }
 
 
+def _personas_path(value):
+    path = Path(value)
+    if not path.is_absolute():
+        path = ROOT / path
+    return path
+
+
 def main():
     parser = argparse.ArgumentParser(description="Generate itineraries for personas.")
     parser.add_argument("--limit", type=int, default=None, help="Only the first N personas")
+    parser.add_argument(
+        "--personas",
+        default="data/personas.json",
+        help="Path to a personas JSON file",
+    )
     args = parser.parse_args()
 
     inventory = json.loads((ROOT / "data" / "inventory.json").read_text())
-    personas = json.loads((ROOT / "data" / "personas.json").read_text())
+    personas_path = _personas_path(args.personas)
+    personas = json.loads(personas_path.read_text())
     if args.limit is not None:
         personas = personas[: args.limit]
+    validation = personas_path.name == "personas_validation.json"
+    # Link validation traces to the managed prompt. The generator text is unchanged.
+    langfuse_prompt = None
+    if validation:
+        langfuse_prompt = get_client().get_prompt("itinerary-generator", label="production")
 
     run_id = f"run-{uuid.uuid4()}"
     total = len(personas)
@@ -49,18 +67,26 @@ def main():
                 flush=True,
             )
             try:
+                tags = [
+                    persona["city"],
+                    persona["persona_template"],
+                    "synthetic",
+                    "v1-prompt",
+                ]
+                if validation:
+                    tags.append("validation-set")
                 with propagate_attributes(
                     user_id=persona["id"],
                     session_id=run_id,
-                    tags=[
-                        persona["city"],
-                        persona["persona_template"],
-                        "synthetic",
-                        "v1-prompt",
-                    ],
+                    tags=tags,
                     metadata=_metadata(persona),
+                    prompt=langfuse_prompt,
                 ):
-                    itinerary = generate_itinerary(persona, inventory)
+                    itinerary = generate_itinerary(
+                        persona,
+                        inventory,
+                        langfuse_prompt=langfuse_prompt,
+                    )
                 days = itinerary.get("days", []) if isinstance(itinerary, dict) else []
                 cost = itinerary.get("total_cost_inr") if isinstance(itinerary, dict) else None
                 print(f"  ok days={len(days)} total_cost_inr={cost}", flush=True)

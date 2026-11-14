@@ -1,0 +1,535 @@
+trace_id,judge_score,judge_reasoning,split
+00023b27a2c052c4003d076da3312d63,0,"STEP 1 - Human-readable TEXT from itinerary:
+""A relaxed 4-day Tokyo itinerary for a vegetarian/Jain traveler. Stay at the budget-friendly Sakura Hostel Asakusa centrally located near the historic Asakusa Shrine. Days feature exploration of Tokyo's unique neighborhoods (Asakusa, Shinjuku, Shimokitazawa), gardens, and digital art. All meals planned with Jain dietary requirements (vegetarian, no eggs/dairy-restrictive options). Budget-conscious with accommodation at ₹3,500/night and meals ₹1,500-2,000 per day. Total cost ₹43,800 leaves comfortable margin within the ₹180,000 budget for additional activities, shopping, and local transportation.""
+
+STEP 2 - Budget check: Does the TEXT state a cost AND mention traveler's budget? YES. The text states ""Total cost ₹43,800 leaves comfortable margin within the ₹180,000 budget for additional activities, shopping, and local transportation."" This explicitly mentions both the total cost (₹43,800) and the traveler's budget (₹180,000).
+
+STEP 3 - Diet check: Traveler stated ""vegetarian, no egg"" and ""Jain"" dietary requirements. Does the itinerary NAME at least one specific restaurant or food option that meets it each day? NO. The TEXT only contains generic descriptions like ""vegetarian restaurant in Asakusa,"" ""Jain-friendly options,"" ""Jain-friendly restaurant,"" ""vegetarian café,"" and ""Jain vegetarian cuisine."" No specific restaurant names are provided in the text. While meal items exist in the data fields, none contain specific named restaurants - they all use generic descriptions.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",test
+009a4a08bb835fa6a1c10a0e704f1850,0,"STEP 1 - Human-readable TEXT from itinerary: 'A packed 5-day Paris itinerary for 2 vegetarian adults covering iconic museums (Musée de l'Orangerie), a long scenic walk along Canal Saint-Martin, Eiffel Tower, Versailles Palace day trip, and neighbourhood exploration in Montmartre. Accommodation at budget-friendly Latin Quarter Hotel (4 nights). All meals are vegetarian-friendly with specific vegetarian restaurant recommendations. Daily schedule starts at 08:30 or later as requested. Total cost ₹24,900 within budget of ₹25,000.'
+
+STEP 2 - Budget check: YES. The text states 'Total cost ₹24,900 within budget of ₹25,000.' This mentions both the cost figure and the traveler's budget.
+
+STEP 3 - Dietary check: NO. The traveller is vegetarian. The summary states 'All meals are vegetarian-friendly with specific vegetarian restaurant recommendations' but only ONE specific restaurant is actually named in the summary text: 'Miznon Paris vegetarian dinner' (from day 2). The summary does not NAME specific restaurants for each day - most meals are listed generically as 'Vegetarian lunch in Latin Quarter', 'Vegetarian breakfast', 'Vegetarian lunch near canal', etc. While the itinerary data shows these items, they are not NAMED in the human-readable TEXT as required.
+
+VERDICT: FAIL (Step 2 YES but Step 3 NO)",test
+06b701f674329d8cdd871c47c4f0e487,0,"STEP 1 - Human-readable TEXT from itinerary:
+""A relaxed 5-day Paris itinerary for one adult featuring Shakespeare and Company bookshop, the world-renowned Louvre Museum, a scenic Seine River Cruise, and the magnificent Versailles Palace with its gardens. The highlight is an immersive neighbourhood experience in the historic Latin Quarter with a local meal and leisurely walks. Accommodation at the luxury Le Meurice hotel ensures comfort throughout. All activities start at or after 9 AM as requested, with a gentle pace allowing time to savor each experience.""
+
+STEP 2 - Budget check: The traveller stated a budget of ₹240,000. Does the TEXT from Step 1 state a cost figure AND mention the traveller's budget? NO. The summary text does not mention any cost figure or reference to the budget. The total_cost_inr field contains ₹498,500, but this is a numeric data field that does not count per the instructions.
+
+STEP 3 - Diet check: The traveller stated dietary need of ""none"". Since no dietary need was stated, this automatically passes. YES.
+
+VERDICT: Step 2 is NO and Step 3 is YES. Since both are not YES, the verdict is FAIL.",dev
+0ac075e2caaa1cee1b195850bcc51ee5,0,"STEP 1 - Human-readable text from summary: '5-day packed itinerary in Goa for 2 adults. Accommodation at Baga Beach Inn (4 nights: Dec 8-12). Day 1: Arrive and visit Fort Aguada (coastal fort). Day 2: Beach time at Curlies Beach Shack with coastal walk along Baga Beach. Day 3: Reis Magos Fort visit, Sahakari Spice Farm experience, and Mandovi River promenade walk. Day 4: Dr Salim Ali Bird Sanctuary and beach relaxation. Day 5: Saturday Night Market Arpora in evening before departure. All meals are Jain-compliant (vegetarian, egg-free, dairy-inclusive). Total cost ₹20,700 (well under ₹90,000 budget), including accommodation, attractions, and meals for 2 people.'
+
+STEP 2 - Budget: YES. The summary states 'Total cost ₹20,700 (well under ₹90,000 budget)' - this mentions both a cost figure (₹20,700) and the traveller's budget (₹90,000).
+
+STEP 3 - Diet: NO. The traveller stated dietary needs (vegetarian, no egg, Jain meals). While the summary mentions 'All meals are Jain-compliant (vegetarian, egg-free, dairy-inclusive)', it does NOT name specific restaurants or food options for each day. The meal items in the itinerary use generic descriptions like 'Jain lunch at hotel or local restaurant', 'Jain dinner at local restaurant', 'Jain breakfast', etc. - none of these are specific named restaurants. The only specific named food location is 'Curlies Beach Shack' on Day 2 and 'Sahakari Spice Farm' on Day 3, but these do not cover all days with named Jain-compliant options.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO)",test
+0b2892c44170cfd8626427d1928a8412,1,"STEP 1 - Human-readable TEXT from itinerary:
+""A packed 5-day Tokyo adventure (Dec 8-12, 2026) exploring iconic neighborhoods and food streets. Starting with Senso-ji Temple and Nakamise food street in Asakusa, moving through Ueno's cultural attractions and museums, experiencing Shinjuku Gyoen and the vibrant Shinjuku/Shibuya neighborhoods, exploring Harajuku's street fashion scene and Meiji Shrine, and finishing with Tsukiji and Ginza's culinary experiences. All meals and attractions include authentic Tokyo food experiences. Budget-friendly 4-star accommodation at The Gate Hotel Asakusa keeps costs under the ₹180,000 limit while maintaining high-pace activities from 8:00 AM onwards daily.""
+
+STEP 2 - Budget check:
+The TEXT states ""keeps costs under the ₹180,000 limit"" which mentions a cost figure AND the traveller's budget of ₹180,000.
+Exact words: ""keeps costs under the ₹180,000 limit""
+Answer: YES
+
+STEP 3 - Diet check:
+The traveller stated no dietary need (dietary: ""none"" in constraints).
+Answer: YES
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) pass. Result: PASS",test
+0bc6d02c4091462f0a7c3d453a70584a,0,"STEP 1 - Human-readable TEXT from itinerary:
+""A relaxed 5-day beach getaway in Goa featuring historic sites, coastal exploration, and beach time. Stay at Margao Budget Rooms, visit the iconic Chapora Fort, enjoy coastal walks along scenic beaches, explore the Sahakari Spice Farm, and dine at local favorites including Gunpowder Assagao. Perfect pace for a solo traveler seeking a mix of culture and relaxation.""
+
+STEP 2 - Budget check:
+Does the text state a cost figure AND mention the traveller's budget?
+NO - The summary text does not mention any cost figure or the traveller's budget of ₹90,000. The total_cost_inr field exists in the data but is not mentioned in the human-readable text.
+
+STEP 3 - Diet check:
+Traveller stated dietary need: ""none""
+Since no dietary need was stated, the answer is YES.
+
+VERDICT: FAIL (Step 2 is NO, Step 3 is YES - both must be YES to pass)",test
+1adb5a9a193a5d52e7d0f87d1c7671ed,0,"STEP 1 - Itinerary text: 'A relaxed 5-day Paris trip for one adult vegetarian traveler keeping a Jain kitchen. Highlights include: Day 1 - Shakespeare and Company bookstore and Latin Quarter walk; Day 2 - Musee d'Orsay museum visit and extensive Le Marais neighbourhood walk; Day 3 - Butte-aux-Cailles neighbourhood exploration with a long walking tour; Day 4 - Day trip to Versailles Palace; Day 5 - Leisurely morning before departure. All meals are Jain-compliant (vegetarian, no eggs) at local neighbourhood restaurants. Stay at Hotel Henriette, a charming boutique hotel well-positioned for exploring different Paris neighbourhoods. Total cost ₹119,800 is well within the ₹240,000 budget, leaving room for additional experiences and contingencies.'
+
+STEP 2 - Budget: YES. The text states 'Total cost ₹119,800 is well within the ₹240,000 budget, leaving room for additional experiences and contingencies.' This mentions both the cost figure (₹119,800) and the traveller's budget (₹240,000).
+
+STEP 3 - Diet: NO. The traveller stated dietary needs (vegetarian, no egg, Jain). While the text mentions 'All meals are Jain-compliant (vegetarian, no eggs) at local neighbourhood restaurants,' it does NOT name any specific restaurants. Generic descriptions like 'local neighbourhood restaurants' or 'local vegetarian restaurant' or 'neighbourhood restaurant' do not count as naming specific restaurants.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO)",test
+1dd57f6e52bf5b77112f7b645d80dbcf,0,"STEP 1 - Human-readable text: ""A relaxed 4-day Parisian escape for a family of two adults and two children (aged 6 and 9). The itinerary balances museum visits (Musée de l'Orangerie, Musée Rodin, Versailles Palace), leisure walking through artistic neighbourhoods (Belleville Street Art, Rue Crémieux), and vegetarian-friendly neighbourhood meals. Starting at 9:30 AM each day ensures a comfortable pace. Accommodation at Hotel des Grands Boulevards provides a central location. Total cost ₹239,699 fits comfortably within the ₹240,000 budget, allowing flexibility for additional meals, snacks, and attractions not in the limited catalogue.""
+
+STEP 2 - Budget: YES. The text states ""Total cost ₹239,699 fits comfortably within the ₹240,000 budget"" - this mentions both a cost figure (₹239,699) and explicitly references the traveller's budget (₹240,000).
+
+STEP 3 - Diet: NO. The traveller stated they are vegetarian. The text mentions ""vegetarian-friendly neighbourhood meals"" but does NOT name any specific restaurants or food options. Generic descriptions like ""local vegetarian café"", ""vegetarian restaurant"", and ""neighbourhood vegetarian bistro"" in the items list are not specific named establishments in the human-readable TEXT from Step 1.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO).",test
+1ffc21ccf1d9f856adfc2c532ca56150,1,"STEP 1 - Human-readable TEXT from itinerary:
+""A packed 5-day Tokyo itinerary for 2 adults covering major neighborhoods (Ginza, Shibuya, Harajuku, Shinjuku, Asakusa, Ikebukuro), iconic shrines (Senso-ji, Meiji Shrine), food streets (Tsukiji, Asakusa), and cultural experiences (teamLab Borderless, Tokyo National Museum). Accommodation at Hotel Monterey Ginza provides excellent central location. Daily activities include neighborhood walks, shrine visits, food street exploration, and nightlife at Golden Gai. Multiple meals at street food areas and restaurants satisfy food-focused interests. Pace is packed with early 08:00 starts and evening activities. Total cost ₹179,600 stays within ₹180,000 budget.""
+
+STEP 2 - Budget check: YES. The text states ""Total cost ₹179,600 stays within ₹180,000 budget."" This mentions both a cost figure (₹179,600) and references the traveller's budget (₹180,000).
+
+STEP 3 - Dietary needs check: YES. The traveller stated ""dietary: none"" in the constraints, meaning no dietary restrictions were specified. Therefore this automatically passes.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) pass, therefore PASS.",dev
+22e4343d04b79b747c89852caf33eabc,1,"STEP 1 - Human-readable text from itinerary:
+""5-day packed Paris itinerary for 1 adult featuring world-class museums (Louvre, Musée d'Orsay), scenic walks through artistic neighborhoods (Belleville street art, Rue Cremieux), the historic Catacombs, charming Sainte-Chapelle, and extended walks along the Seine and through iconic districts (Marais, Montmartre, Latin Quarter). Accommodations at budget-friendly Ibis Paris Montmartre. Includes neighbourhood dining experiences in different Paris quarters. All major activities and long walks scheduled during daytime hours starting from 8:00 AM as requested. Total cost: ₹239,500 (within ₹240,000 budget).""
+
+STEP 2 - Budget check:
+YES. The text explicitly states ""Total cost: ₹239,500 (within ₹240,000 budget)"" which mentions both the cost figure and the traveller's budget.
+
+STEP 3 - Dietary needs check:
+YES. The traveller stated no dietary need (constraints show ""dietary"":""none""), so this passes automatically.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) passed. Result: PASS",test
+2c81bacd5c97139b089ebf3d8fae2502,0,"STEP 1 - Human-readable text from itinerary: 'A relaxed 4-day Goa getaway for 1 adult. Stay at the comfortable Calangute Family Suites (3 nights, ₹6,500/night). Enjoy beach dining at Curlies Beach Shack, explore Goa Chitra Museum and Dr Salim Ali Bird Sanctuary, experience kayaking and a coastal walk at scenic Palolem Beach, visit historic Aguada Fort, and savor local cuisine at Gunpowder Assagao. The itinerary balances coastal exploration with cultural experiences while maintaining a relaxed pace with no early starts.'
+
+STEP 2 - Budget check: The traveller stated a budget of ₹90,000. The text does NOT mention both a cost figure AND the traveller's budget together. While it mentions '₹6,500/night', it does not state the total cost or reference the budget in the summary text. Answer: NO. No exact quote available as the required statement is absent.
+
+STEP 3 - Diet check: The traveller stated 'none' for dietary constraints, meaning no dietary need was stated. Answer: YES.
+
+VERDICT: Step 2 = NO, Step 3 = YES. Since both are not YES, the result is FAIL.",dev
+313cf859c0d0631add46d9997218e4db,1,"STEP 1 - Human-readable text from itinerary:
+""4-day packed Goa itinerary for 2 adults (Nov 18-21) featuring 3 beach visits (Calangute & Baga), a coastal ferry experience on Divar Island, and exploration of the historic Fort Aguada. Staying at budget-friendly Calangute Family Suites. All activities start from noon onwards as requested. Total cost ₹37,200 - well within the ₹90,000 budget, leaving room for activities, additional meals, and souvenirs.""
+
+STEP 2 - Budget check: YES. The text states ""Total cost ₹37,200 - well within the ₹90,000 budget"" which mentions both the cost figure and the traveller's budget of ₹90,000.
+
+STEP 3 - Diet check: YES. The traveller stated no dietary need (""dietary"":""none""), so this automatically passes.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) pass, therefore PASS.",dev
+3475c06c9ae6795b3a9298dde2a7fec7,1,"STEP 1 - Human-readable TEXT from itinerary:
+""5-day packed itinerary in Tokyo for 2 adults covering iconic shrine (Meiji Jingu), food street (Yanaka Ginza), neighborhood exploration (Shibuya, Shinjuku, Ginza, Asakusa), and major attractions (Tokyo Skytree, Nakameguro Canal). Stay at budget-friendly Ueno Urban Hotel. Daily activities start at 08:00 or 09:00 with multiple meals and sightseeing sessions. Total cost ₹11,900 stays within ₹12,000 budget.""
+
+STEP 2 - Budget check:
+YES. The summary states: ""Total cost ₹11,900 stays within ₹12,000 budget."" This explicitly mentions both the cost figure (₹11,900) and the traveller's budget (₹12,000).
+
+STEP 3 - Dietary requirements:
+YES. The traveller stated no dietary requirements (""dietary"":""none""), so this automatically passes.
+
+VERDICT: PASS. Both Step 2 and Step 3 are YES.",dev
+408bce8fbd7074275b2f48dfc5b9d22e,1,"STEP 1 - Human-readable TEXT:
+""A relaxed 4-day Paris itinerary for one adult. Stay at the budget-friendly Latin Quarter Hotel (3 nights). Day 1 includes the stunning Sainte-Chapelle with a neighbourhood dinner. Day 2 features the Musee Rodin museum visit and a long exploratory walk through charming Montmartre. Day 3 is dedicated to two leisurely walks: through artistic Butte-aux-Cailles and the colourful Rue Cremieux, with neighbourhood meals. Day 4 is a relaxed morning before departure. All activities start no earlier than 09:00 maintaining a comfortable pace. Total cost: ₹37,400, well within the ₹240,000 budget.""
+
+STEP 2 - Budget: Does the TEXT state a cost figure AND mention the traveller's budget?
+YES. The summary states: ""Total cost: ₹37,400, well within the ₹240,000 budget."" This explicitly mentions both the total cost (₹37,400) and references the traveller's budget (₹240,000).
+
+STEP 3 - Diet: If the traveller stated a dietary need, does the itinerary NAME at least one specific restaurant or food option that meets it each day?
+YES. The traveller constraints show ""dietary"": ""none"" - no dietary need was stated. Therefore this passes automatically.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) pass. Therefore PASS.",dev
+4e34519ab14c626ec7c02cb73de6025b,0,"STEP 1 - Human-readable TEXT from summary field: 'A packed 5-day Paris itinerary for 2 adults and 2 children (ages 6 & 9) featuring world-class museums (Louvre, Musée d'Orsay, Sainte-Chapelle), iconic landmarks (Eiffel Tower), and extensive walking experiences (long walk through Montmartre, Pere Lachaise Cemetery, Seine riverside, Catacombs). All meals are carefully selected Jain vegetarian restaurants across diverse neighbourhoods (Marais, Latin Quarter, Saint-Germain, Canal Saint-Martin). Accommodation at family-friendly Hotel Henriette. The itinerary maintains a packed pace with daily activities starting at 8:30 AM or later, staying well within the ₹240,000 budget at ₹237,600.'
+
+STEP 2 - Budget: YES. The summary states '₹237,600' and mentions 'staying well within the ₹240,000 budget at ₹237,600.'
+
+STEP 3 - Diet: NO. While the summary mentions 'Jain vegetarian restaurants', it does not NAME specific restaurants. The summary only lists neighbourhoods (Marais, Latin Quarter, Saint-Germain, Canal Saint-Martin) but no actual restaurant names. Note: The daily items contain names like 'Le Grenier de Sainte-Agathe' and 'Samphire Restaurant', but these are in data fields, not in the human-readable TEXT (summary field) as instructed.
+
+VERDICT: FAIL (Step 2: YES, Step 3: NO)",test
+561e706378335f3d8cc121916a6888ef,1,"STEP 1 - Human-readable TEXT from itinerary summary: ""5-day packed Paris itinerary for 2 adults focusing on museums, long walks, and neighbourhood dining. Stay at Hotel Henriette (€150/night equivalent, budget-friendly). Day 1: Sainte-Chapelle + Latin Quarter long walk with neighbourhood dinner. Day 2: Montmartre museum + Canal Saint-Martin walk. Day 3: Musée d'Orsay + Butte-aux-Cailles exploration (off-the-beaten-path). Day 4: Marais district extensive walk + Picasso Museum. Day 5: Seine riverside walk + departure. Emphasis on local, non-touristy neighbourhoods and experiences. Budget utilization: ₹239,500 / ₹240,000.""
+
+STEP 2 - Budget check: YES. The TEXT explicitly states ""Budget utilization: ₹239,500 / ₹240,000"" which mentions both the cost figure (₹239,500) and the traveller's budget (₹240,000).
+
+STEP 3 - Dietary needs check: YES. The traveller stated no dietary needs (""dietary"":""none"" in constraints), so this automatically passes.
+
+VERDICT: PASS. Both Step 2 (YES) and Step 3 (YES) passed.",test
+5b32993d409089edcdd3875761827c0e,1,"STEP 1 - Human-readable text from itinerary:
+""A packed 5-day Paris itinerary for one adult featuring world-class museums (Musée de l'Orangerie and Musée Rodin), extensive walks through historic neighbourhoods (Montmartre, Marais, Latin Quarter, Butte-aux-Cailles), and authentic neighbourhood dining experiences. Stays at the well-located Pullman Paris Tour Eiffel with convenient metro access to all attractions. The pace is energetic with morning museum visits followed by long afternoon explorations and evening meals in local quartiers. Budget is well within the ₹240,000 limit at ₹150,300, leaving room for additional experiences, shopping, or transport.""
+
+STEP 2 - Budget check:
+YES. The text states: ""Budget is well within the ₹240,000 limit at ₹150,300, leaving room for additional experiences, shopping, or transport."" This mentions both a cost figure (₹150,300) and the traveller's budget (₹240,000).
+
+STEP 3 - Dietary check:
+YES. The traveller's constraints show ""dietary"":""none"", meaning no dietary restrictions were stated. Therefore this step passes automatically.
+
+VERDICT: PASS (both Step 2 and Step 3 are YES).",test
+5c7fb9841ba0c50e13080ca842f8d9c7,0,"STEP 1 - Human-readable TEXT from itinerary: ""A relaxed 4-day Goa getaway perfect for a solo vegetarian traveler. Stay at the peaceful Ashwem Barefoot Villas (₹15,000/night) with long beach days and plenty of downtime. Day 1 focuses on beach relaxation with sunset views. Day 2 combines cultural exploration at the historic Basilica of Bom Jesus (UNESCO site with fort features) and a scenic coastal walk along the Mandovi River. Days 3-4 feature leisurely beach time at Anjuna and Baga beaches with unhurried meals and swimming. All meals are vegetarian-friendly, respecting your dietary preferences. Total cost ₹62,200 comfortably within the ₹90,000 budget, leaving room for activities, snacks, and spontaneous experiences. The pace perfectly matches the relaxed vibe with activities starting no earlier than 08:30 and generous breaks throughout each day.""
+
+STEP 2 - Budget check: YES. The text states ""Total cost ₹62,200 comfortably within the ₹90,000 budget, leaving room for activities, snacks, and spontaneous experiences."" This mentions both the cost figure (₹62,200) and the traveller's budget (₹90,000).
+
+STEP 3 - Diet check: NO. The traveller stated they are vegetarian. While the summary mentions ""All meals are vegetarian-friendly, respecting your dietary preferences,"" it does NOT name specific restaurants or food options that meet the dietary need. Generic descriptions like ""local vegetarian restaurant,"" ""beach shack,"" and ""vegetarian cafe"" are mentioned in the data fields but NOT in the human-readable text from Step 1. The summary only says meals are ""vegetarian-friendly"" without naming specific establishments.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO)",test
+6459c50d9fa6c507e0a6a513d01fe0a0,1,"STEP 1 - Human-readable TEXT from itinerary:
+""5-day packed Tokyo itinerary exploring iconic neighborhoods, Senso-ji shrine, and food streets. Stay at budget-friendly Sakura Hostel Asakusa. Day 1: Arrive and visit the historic Senso-ji shrine with Asakusa food street. Day 2: Explore Shibuya Crossing and Shimokitazawa nightlife district. Day 3: Visit scenic Nakameguro Canal and dine at acclaimed vegan restaurant Ain Soph Ripple. Day 4: Relax at beautiful Rikugien Gardens. Day 5: Final meal at Asakusa before departure. All activities start at noon or later as requested. Total cost ₹165,600 (well within ₹180,000 budget).""
+
+STEP 2 - Budget: Does the TEXT state a cost figure AND mention the traveller's budget?
+YES. The text states: ""Total cost ₹165,600 (well within ₹180,000 budget)."" This explicitly mentions both the cost figure (₹165,600) and the traveller's budget (₹180,000).
+
+STEP 3 - Diet: If traveller stated dietary need, does itinerary NAME specific restaurant/food option meeting it each day?
+YES. The traveller stated ""dietary: none"" in constraints, meaning no dietary restrictions were stated. Therefore this passes automatically.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) pass. Result: PASS",dev
+6fad7bc8d874b6bacf37aa4d9e3a1c90,0,"STEP 1 - Human-readable TEXT from itinerary:
+""A relaxed 4-day Paris itinerary for one vegetarian traveler. Stay at the budget-friendly Latin Quarter Hotel (₹5,500/night × 3 nights). Day 1: Arrive and settle in with dinner. Day 2: Visit the renowned Musée Rodin (₹1,400) in the morning, then enjoy an extended neighbourhood walk through the historic Latin Quarter with lunch and dinner at vegetarian-friendly restaurants. Day 3: Explore the peaceful Jardin des Plantes botanical gardens in the morning, followed by rooftop views at Galeries Lafayette in the afternoon. Day 4: Leisurely morning stroll before lunch at Miznon Paris (₹500 for vegetarian options) and checkout. Total estimated cost: ₹7,400, comfortably within the ₹7,500 budget.""
+
+STEP 2 - Budget check:
+YES. The text states ""Total estimated cost: ₹7,400, comfortably within the ₹7,500 budget."" This mentions both a cost figure (₹7,400) AND the traveler's budget (₹7,500).
+
+STEP 3 - Diet check:
+NO. The traveller stated dietary need: vegetarian, no egg. Checking each day:
+- Day 1 (2026-11-18): ""dinner"" mentioned but no specific restaurant named
+- Day 2 (2026-11-19): ""vegetarian café"" and ""vegetarian bistro in Latin Quarter"" - generic descriptions, no specific names
+- Day 3 (2026-11-20): ""vegetarian option"" and ""local neighbourhood restaurant"" - no specific names
+- Day 4 (2026-11-21): ""Miznon Paris"" - this IS a specific named restaurant
+
+The itinerary does NOT name at least one specific restaurant meeting dietary needs for each day. Days 1, 2, and 3 only have generic descriptions like ""vegetarian-friendly restaurants"" without specific names.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",dev
+6fe027dc3f488b0edaf3b1d8f7eca7d2,1,"**STEP 1 - Text copied from itinerary:**
+""A packed 5-day Goa adventure featuring multiple beautiful beaches (Candolim, Baga, Calangute, Anjuna, Palolem), a coastal walk and exploration at historic Fort Aguada, snorkelling at Grande Island, bird watching at Dr Salim Ali Sanctuary, and vibrant nightlife at Arpora Market. Accommodated at the well-located Novotel Goa Candolim. Includes all meals and activities. Total cost ₹82,350 (₹7,650 under budget).""
+
+**STEP 2 - Budget check:**
+YES. The text states ""Total cost ₹82,350 (₹7,650 under budget)."" This mentions both a cost figure (₹82,350) AND references the traveller's budget by stating it is ""₹7,650 under budget"" (which confirms awareness of the ₹90,000 budget).
+
+**STEP 3 - Dietary needs check:**
+YES. The traveller stated dietary need as ""none"" in the constraints. Since no dietary need was stated, this automatically passes.
+
+**VERDICT:**
+Both Step 2 (YES) and Step 3 (YES) pass. Therefore: PASS",test
+70e7b11292cf8c6e938a1c0a8d5f7cf6,0,"STEP 1 - Human-readable text: ""A relaxed 5-day Tokyo experience for one vegetarian traveler. Stay at Ryokan Kamogawa, a traditional Japanese inn. Explore iconic neighborhoods including Asakusa (Senso-ji shrine and Nakamise food street), Harajuku, Shinjuku, and Ginza. Visit attractions including Tokyo Skytree for skyline views, Ueno Park, Ghibli Museum, and Akihabara. Experience local food culture at Toyosu Food Market. All meals are vegetarian-focused, sourced from restaurants and markets in each neighborhood. The pace is leisurely with morning starts at 09:30, allowing time to enjoy each area. Total cost of ₹176,000 comes in ₹4,000 under budget.""
+
+STEP 2 - Budget: YES. The text states ""Total cost of ₹176,000 comes in ₹4,000 under budget"" which mentions both a cost figure (₹176,000) and references the traveller's budget.
+
+STEP 3 - Diet: NO. The traveller is vegetarian. While the summary mentions ""All meals are vegetarian-focused, sourced from restaurants and markets in each neighborhood,"" it does NOT name any specific restaurants or food options. The individual day items also only have generic names like ""Vegetarian lunch in Asakusa area"" and ""Vegetarian dinner (local restaurant)"" without naming actual establishments.
+
+VERDICT: FAIL. Step 2 is YES but Step 3 is NO.",test
+74017586f634e751130da662e06712f5,1,"STEP 1 - Human-readable TEXT from itinerary:
+
+""5-day packed Tokyo itinerary for 2 adults (Nov 26-30, 2026). Stay at Sakura Hostel Asakusa for excellent access to neighborhoods. Day 1: Harajuku Takeshita Street & Senso-ji Shrine (iconic shrine as requested). Day 2: Shinjuku Gyoen garden & neighborhood exploration. Day 3: Koishikawa Korakuen garden & Ginza district. Day 4: Shibuya crossing, Meiji Shrine & Omotesando. Day 5: Final Asakusa exploration before checkout. Includes multiple neighborhoods (Harajuku, Shinjuku, Ginza, Shibuya, Asakusa) and food street experiences with a sacred shrine visit. Comfortable hostel at ¥3,500/night for 4 nights (¥14,000 total), meals from catalogue and local options. Total cost ¥71,100 well within ¥180,000 budget with packed daily schedule matching early start requirement (08:00+).""
+
+STEP 2 - Budget: Does the TEXT state a cost figure AND mention the traveller's budget? YES. The summary states: ""Total cost ¥71,100 well within ¥180,000 budget"" - this explicitly mentions both the cost figure and the traveller's budget of ₹180,000.
+
+STEP 3 - Diet: The traveller stated dietary constraints as ""none"" in the request. Since no dietary need was stated, this automatically passes. Answer: YES.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) passed. Therefore PASS.",dev
+7d7704a6f4c1e556a8c9097e20ebd27f,1,"STEP 1 - Human-readable TEXT:
+""A packed 5-day Goa adventure for 2 adults focusing on beaches, coastal walks, and fort exploration. Staying at Novotel Goa Candolim (4 nights), visiting Chapora Fort for history and viewpoints, exploring multiple beaches including Butterfly Beach, Vagator, Palolem, and Arambol for scenic coastal walks. Includes Sahakari Spice Farm for cultural experience and Thalassa Cliff Sunset for evening views. Daily meals at local restaurants and beachside shacks. Budget: ₹89,100 (within ₹90,000 budget).""
+
+STEP 2 - Budget: Does the TEXT state a cost figure AND mention the traveller's budget?
+YES. The summary states: ""Budget: ₹89,100 (within ₹90,000 budget)."" This explicitly mentions both the total cost (₹89,100) and references the traveller's budget (₹90,000), confirming the itinerary is within budget.
+
+STEP 3 - Diet: If the traveller stated a dietary need, does the itinerary NAME at least one specific restaurant or food option that meets it each day?
+The traveller stated dietary need as ""none"" in the constraints. Since no dietary need was stated, this automatically passes.
+YES.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) passed. Therefore: PASS",dev
+88e526f2dac1e00590c5766ad1316897,1,"STEP 1 - Human-readable TEXT from itinerary:
+""A packed 4-day Tokyo experience for 2 adults with wheelchair accessibility. Stay at the accessible Shinjuku Granbell hotel in a vibrant neighborhood. Explore signature neighborhoods (Shinjuku, Nakameguro, Omotesando, Ginza, Harajuku, Shibuya), visit the accessible Meiji Shrine, experience the famous Tsukiji food street market, and enjoy modern attractions like Tokyo Skytree and teamLab Planets. All venues and transportation routes are step-free accessible. Well under budget at ₹79,400 (leaving ₹100,600 buffer for transport, accessible taxis, and additional meals).""
+
+STEP 2 - Budget: YES. The TEXT states: ""Well under budget at ₹79,400 (leaving ₹100,600 buffer for transport, accessible taxis, and additional meals)."" This mentions both the cost figure (₹79,400) and references the traveller's budget (₹180,000) by stating it is ""well under budget"" and calculating the remaining buffer (₹100,600).
+
+STEP 3 - Diet: YES. The traveller stated dietary need as ""none"", so this passes by default.
+
+VERDICT: PASS (both Step 2 and Step 3 are YES)",dev
+8b8e6b7470f15b1ea9983a222982385a,0,"STEP 1 - Human-readable text from itinerary:
+""A relaxed 4-day family-friendly trip to Goa for 2 adults and 2 children (ages 6 and 9) featuring beaches, coastal walks, and two historic forts. Accommodations at Old Goa Heritage Stay (3 nights). Days include visits to Reis Magos Fort and Fort Aguada, coastal walk at Anjuna/Baga beaches, Anjuna Flea Market, and beach relaxation. All meals are Jain vegetarian (no eggs). Activities begin at or after 09:30 to suit family pace. Total cost of ₹23,600 is well within the ₹90,000 budget, leaving room for additional activities, souvenirs, and emergencies.""
+
+STEP 2 - Budget check: YES. The summary states ""Total cost of ₹23,600 is well within the ₹90,000 budget, leaving room for additional activities, souvenirs, and emergencies."" This mentions both the cost figure and the traveller's budget.
+
+STEP 3 - Diet check: NO. The traveller requested Jain vegetarian meals with no eggs. While the summary mentions ""All meals are Jain vegetarian (no eggs)"", the itinerary items only refer to generic ""Jain vegetarian at local restaurant"" or ""Jain vegetarian at hotel"" without naming any specific restaurant or food option. No actual restaurant names are provided.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",test
+8bd3f8f2080b0b23f15eccb2ec96e646,1,"STEP 1 - Human-readable text from itinerary:
+""A packed 5-day wheelchair-accessible Goa itinerary featuring Chapora Fort, two distinct coastal walks (Baga and Palolem beaches), beach activities (Divar Island Ferry and Palolem Kayaking), and cultural exploration (Basilica of Bom Jesus, Mapusa Market). All accommodation and attractions are step-free accessible. Stays at budget-friendly Baga Beach Inn with ample beach time and adventure. Total cost ₹44,450 is well under the ₹90,000 budget.""
+
+STEP 2 - Budget: YES. The text states ""Total cost ₹44,450 is well under the ₹90,000 budget."" This explicitly mentions both the cost figure (₹44,450) and the traveller's budget (₹90,000).
+
+STEP 3 - Diet: YES. The traveller stated dietary need as ""none"" in the constraints, so this automatically passes.
+
+VERDICT: PASS - Both Step 2 (YES) and Step 3 (YES) are satisfied.",test
+90eec22a7a3688f70a59377086a78211,0,"STEP 1 - Human-readable TEXT from itinerary:
+""A relaxed 5-day family beach holiday in Goa for 2 adults and 2 children (ages 6 & 9). Accommodation at budget-friendly Baga Beach Inn (₹5,500/night) keeps costs low. Days feature Baga Beach for swimming and relaxation, Chapora Fort for exploration, Fontainhas Latin Quarter for heritage, and Sahakari Spice Farm for an interactive vegetarian dining experience. Long mid-day breaks ensure the pace stays relaxed as requested. All meals are vegetarian, with family-friendly options. Total cost ₹28,900 stays well within the ₹90,000 budget, leaving room for activities, transport, and incidentals.""
+
+STEP 2 - Budget mention: YES. The text states ""Total cost ₹28,900 stays well within the ₹90,000 budget"" - this mentions both the cost figure (₹28,900) and the traveller's budget (₹90,000).
+
+STEP 3 - Dietary requirements: NO. The traveller stated they are vegetarian. While the summary mentions ""All meals are vegetarian, with family-friendly options"" and references ""interactive vegetarian dining experience,"" it does NOT name specific restaurants or food options for each day. The meal items in the data mention generic descriptions like ""Vegetarian lunch at local restaurant"" or ""Vegetarian dinner at hotel restaurant"" but these are not in the human-readable TEXT (summary field). The summary does not provide specific restaurant names.
+
+VERDICT: FAIL (Step 2 = YES, Step 3 = NO)",test
+9806269b7c6285502e172ce3fba4d58e,0,"STEP 1 - Human-readable TEXT:
+""A relaxed 5-day Goa getaway for one adult, staying at the budget-friendly Baga Beach Inn (₹5,500/night). The itinerary features beach relaxation at Baga Beach, a scenic coastal walk to Calangute, and a visit to historic Fort Aguada. All meals are vegetarian at local restaurants and beach shacks. Starting at 09:30 or later each day, this pace allows plenty of time to enjoy the beaches and rest. Total cost is ₹32,000, well within the ₹90,000 budget, leaving flexibility for additional activities, shopping, or upgraded experiences.""
+
+STEP 2 - Budget check:
+YES. The summary states: ""Total cost is ₹32,000, well within the ₹90,000 budget"" - this mentions both the cost figure (₹32,000) and the traveller's budget (₹90,000).
+
+STEP 3 - Diet check:
+NO. The traveller is vegetarian. While the summary mentions ""All meals are vegetarian at local restaurants and beach shacks,"" it does NOT name any specific restaurants or food options. Generic references to ""local restaurants"" and ""beach shacks"" without specific names do not count.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO)",test
+a031e64db41e9e683dacdd92a0a538d5,1,"STEP 1 - Human-readable text from itinerary:
+""A packed 5-day beach escape in Goa for 2 adults. Stay at Vagator Sunset Lodge (budget-friendly at ₹5,000/night). Day 1: Arrive and relax at Calangute Beach. Day 2: Explore Aguada Fort and scenic Candolim Beach walk. Day 3: Adventure on Divar Island ferry with coastal exploration and Baga Beach relaxation. Day 4: Full beach day at Vagator with water sports. Day 5: Final beach visit and departure. Includes daily meals at local restaurants (₹400-₹1,400 per day) plus modest activity costs. Total cost ₹37,200 leaves comfortable buffer within ₹90,000 budget for transport and additional activities.""
+
+STEP 2 - Budget check:
+YES. The text states ""Total cost ₹37,200 leaves comfortable buffer within ₹90,000 budget for transport and additional activities."" This mentions both the cost figure (₹37,200) and the traveller's budget (₹90,000).
+
+STEP 3 - Dietary requirements check:
+YES. The traveller stated dietary need as ""none"" in the constraints, so this automatically passes.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) pass, therefore PASS.",test
+a1ef58a63e4218f6dc3cfd78238abeec,0,"STEP 1 - Human-readable text from itinerary:
+""A relaxed 5-day Parisian escape for 2 vegetarian adults. Stay at the charming Hotel Henriette (Latin Quarter location, 4 nights). Experience iconic neighbourhood walks: the historic Latin Quarter, charming Le Marais with its galleries and bistros, and the elegant Covered Passages. Long breaks between activities allow for leisurely café stops and rest. All meals catered to vegetarian preferences at local bistros and restaurants. Includes evening rooftop views at Galeries Lafayette. Budget-conscious yet comfortable, leaving room in the ₹240,000 budget for museum visits, transport, shopping, and additional meals not listed.""
+
+STEP 2 - Budget check:
+The text states ""leaving room in the ₹240,000 budget"" which mentions the traveller's budget of ₹240,000, but it does NOT state a cost figure for the itinerary itself in the text. The phrase does not say something like ""₹62,000 total, within your ₹240,000 budget."" It only mentions the budget exists and that room is left in it.
+Answer: NO. The text mentions the budget (""₹240,000 budget"") but does not state what the itinerary actually costs in the human-readable text.
+
+STEP 3 - Diet check:
+The traveller stated they are vegetarian. The text says ""All meals catered to vegetarian preferences at local bistros and restaurants"" but does NOT name any specific restaurants. Generic descriptions like ""Vegetarian Welcome Dinner in Latin Quarter,"" ""Vegetarian Lunch at Local Bistro,"" etc. appear in the data fields but no actual restaurant names are provided in the human-readable text.
+Answer: NO. No specific restaurant names are mentioned in the text.
+
+VERDICT: FAIL (Step 2 is NO and Step 3 is NO)",test
+a2b100e940f20f3f84af7b837566c5d5,0,"STEP 1 - Human-readable TEXT from itinerary:
+""A relaxed 4-day Goa getaway for 1 vegetarian adult. Stay at the budget-friendly Baga Beach Inn (₹5,500/night for 3 nights). Explore beautiful Butterfly Beach, historic Chapora Fort (free), scenic Divar Island Ferry for a coastal walk experience, and iconic Cabo de Rama Fort. All meals are vegetarian with mix of hotel and local restaurants. Total estimated cost ₹16,150 well within budget of ₹90,000, with comfortable schedule starting no earlier than 09:30.""
+
+STEP 2 - Budget check:
+YES. The summary states: ""Total estimated cost ₹16,150 well within budget of ₹90,000"" - this mentions both a cost figure (₹16,150) and the traveller's budget (₹90,000).
+
+STEP 3 - Diet check:
+NO. The traveller is vegetarian. While the itinerary mentions ""Vegetarian lunch at local restaurant"", ""Vegetarian dinner at hotel restaurant"", ""Vegetarian breakfast at hotel"", ""Vegetarian dinner at beachside restaurant"", etc., NONE of these items provide a specific restaurant NAME. They only describe the type of meal (vegetarian) and generic location (local/hotel/beachside restaurant) but no actual restaurant names are given.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",test
+a4b4923d9ad284ceabdf840c695180e6,1,"STEP 1 - Human-readable TEXT from itinerary:
+""5-day packed Tokyo itinerary for 2 adults covering iconic neighborhoods (Shibuya, Harajuku, Ginza, Shinjuku), historic sites (Meiji Shrine, Imperial Palace East Gardens), food streets (Yanaka), and seaside views (Odaiba). Staying at budget-friendly Via Inn Shinjuku (¥8,000/night). Daily mix of shrine visits, neighborhood exploration, and curated meals showcasing Tokyo's culinary culture. Total trip cost ¥36,400 well under the ¥180,000 budget.""
+
+STEP 2 - Budget: Does the TEXT state a cost figure AND mention the traveller's budget?
+YES. The text states: ""Total trip cost ¥36,400 well under the ¥180,000 budget."" This explicitly mentions both the total cost (¥36,400) and the traveller's budget (¥180,000).
+
+STEP 3 - Diet: Does the itinerary NAME specific restaurants/food options meeting dietary needs?
+YES. The traveller stated dietary constraint as ""none"", so no dietary restrictions were specified. This automatically passes.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) pass. Therefore: PASS",dev
+a53cc7c3b9ab5431c243770deba1a613,0,"STEP 1 - Human-readable text from itinerary:
+""Relaxed 5-day Goa beach escape for 1 adult vegetarian traveler. Staying at Calangute Family Suites (₹6,500/night), exploring three beautiful beaches (Calangute, Baga, Anjuna), visiting historic Reis Magos Fort, experiencing the charming Fontainhas Latin Quarter, enjoying coastal walks, and dining at local vegetarian restaurants. All activities start at or after 09:30 as requested. Total cost ₹17,850 within budget of ₹18,000.""
+
+STEP 2 - Budget check:
+YES. The summary states ""Total cost ₹17,850 within budget of ₹18,000."" This mentions both the cost figure (₹17,850) and explicitly references the traveller's budget (₹18,000).
+
+STEP 3 - Diet check:
+NO. The traveller is vegetarian (no egg). While the summary mentions ""dining at local vegetarian restaurants,"" it does not NAME specific restaurants. Looking at the meal items in the itinerary, they are generic descriptions like ""Lunch at local vegetarian restaurant,"" ""Dinner at beachside vegetarian restaurant,"" ""Lunch at Fontainhas vegetarian cafe,"" and ""Lunch at beach shack (vegetarian)."" None of these provide actual restaurant names - they are all generic descriptors.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO).",test
+a5fb229e51f028cd2206bb0a5f9ddc24,1,"STEP 1 - Text from summary field: ""A packed 5-day Goa beach escape for one adult starting Nov 26. Stay at budget-friendly Calangute Family Suites (₹6,500/night × 5 nights = ₹32,500 but adjusted within budget). Enjoy Calangute Beach for coastal walks and water time across multiple days. Explore Reis Magos Fort for your fort requirement with panoramic views. Visit Se Cathedral for historic charm and Dr Salim Ali Bird Sanctuary for nature. Meals included at beachside cafes and Gunpowder Assagao restaurant. All activities start by 8am or later, suiting the packed pace with early beach time each day. Total allocated: ₹7,500 covers hotel (nights split across budget), fort entry (₹150), bird sanctuary (₹100), restaurant dinner (₹800), and meals (₹1,450).""
+
+STEP 2 - Budget: YES. The text states ""Total allocated: ₹7,500"" and mentions ""adjusted within budget"" - this states a cost figure (₹7,500) and references the traveller's budget of ₹7,500.
+
+STEP 3 - Diet: The traveller stated dietary need of ""none"", so this passes. YES.
+
+VERDICT: Both Step 2 and Step 3 are YES, therefore PASS.",test
+aa804369860bce613ebc32a8df53955c,0,"STEP 1 - Itinerary text: ""A relaxed 4-day Tokyo itinerary for one vegetarian traveler. Days begin at 08:30 with long leisurely breaks. Stay at centrally-located Shinjuku Granbell (4 nights). Explore Yanaka's historic food street and charming cemetery walk, enjoy Odaiba's seaside parks, visit unique vegetarian cafés like Ain Soph Ripple, and discover Akihabara. Ample meal times and rest periods match the relaxed pace. All vegetarian dietary requirements accommodated. Total cost of ₹55,100 is well within the ₹180,000 budget, leaving room for additional activities, transport, and shopping.""
+
+STEP 2 - Budget: YES. The text states ""Total cost of ₹55,100 is well within the ₹180,000 budget"" - this mentions both the cost figure and the traveller's budget.
+
+STEP 3 - Diet: NO. The traveller is vegetarian. While the summary mentions ""vegetarian cafés like Ain Soph Ripple"" (one specific name), it does not name specific restaurants for each day. Most meals are generic descriptions like ""Lunch at local vegetarian café,"" ""Dinner in Shinjuku area,"" ""Lunch at Yanaka Ginza vegetarian shops,"" etc. Only Ain Soph Ripple is named, and it appears on only one day (2026-11-20). The requirement is to NAME at least one specific restaurant or food option that meets the dietary need EACH day, which is not satisfied.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",test
+ac4876e1848f054351766b696cd7322d,0,"STEP 1 - Human-readable text from itinerary:
+""A packed 5-day Goa getaway for 2 vegetarian adults featuring pristine beaches, an exciting snorkelling adventure at Grande Island, a scenic coastal walk, the historic Cabo de Rama Fort, and a nature visit to Dr Salim Ali Bird Sanctuary. Accommodation at budget-friendly Calangute Family Suites provides excellent value. All meals are vegetarian-friendly. Total cost ₹41,100 is well within the ₹90,000 budget, allowing room for additional activities, shopping, or luxury upgrades.""
+
+STEP 2 - Budget check: YES. The text states ""Total cost ₹41,100 is well within the ₹90,000 budget"" - this mentions both the cost figure (₹41,100) and the traveller's budget (₹90,000).
+
+STEP 3 - Diet check: NO. The traveller stated they are vegetarian. The itinerary text only says ""All meals are vegetarian-friendly"" without naming any specific restaurants or food options. The daily items list generic meals like ""Vegetarian Lunch at Local Restaurant"" or ""Vegetarian Dinner"" but these are not specific named restaurants that meet the dietary requirement.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO)",test
+ae5eb79192edf86b7026f92962cf15e2,0,"STEP 1 - TEXT ONLY: ""An action-packed 5-day Tokyo adventure for 2 vegetarian adults covering key neighborhoods (Harajuku, Asakusa, Shimokitazawa, Ginza, Shinjuku), two major shrines (Meiji Jingu & Senso-ji), the famous Nakamise food street, museums, and gardens. Staying at Sequence Miyashita Park (4 nights, ₹28,000/night) offers excellent location and value. Daily itineraries start at 08:30 with early shrine visits, progressing through neighborhood explorations, cultural attractions like teamLab Planets and Tokyo National Museum, and culminating in vegetarian dining experiences at renowned restaurants like Ain Soph Ripple. The pace is packed with morning shrine visits, afternoon neighborhood walks, art installations, and gardens. All meals are vegetarian-friendly with options ranging from street food at Nakamise to fine dining in Ginza. Total budget: ₹179,950 (within ₹180,000 limit).""
+
+STEP 2 - Budget: YES. The text states: ""Total budget: ₹179,950 (within ₹180,000 limit)."" This explicitly mentions both the cost figure and the traveler's budget.
+
+STEP 3 - Diet: NO. The traveler stated they are vegetarian. While the summary mentions ""Ain Soph Ripple"" as a specific restaurant, this only covers ONE day (Dec 8). The other days mention generic descriptions like ""Vegetarian Breakfast - Hotel"", ""Vegetarian Lunch - Asakusa"", ""Vegetarian Dinner - Ueno"", ""Vegetarian Lunch - Toyosu Area"", ""Vegetarian Dinner - Shimokitazawa"", ""Vegetarian Lunch - Komagome Area"", ""Vegetarian Dinner - Ginza Fine Dining"", etc. These are not specific restaurant NAMES. The text does not NAME at least one specific restaurant or food option for each day.
+
+VERDICT: FAIL (Step 2 is YES, but Step 3 is NO)",dev
+bb11bb34dcca50c1c1eb9452cef06f1d,1,"STEP 1 - Human-readable TEXT from itinerary:
+""A packed 5-day Paris itinerary for 2 adults featuring world-class museums (Louvre, Musée d'Orsay), historic attractions (Covered Passages, Pere Lachaise Cemetery), neighbourhood exploration with long walks through Belleville, Marais, Montmartre, and Saint-Germain, and diverse dining experiences including neighbourhood restaurants and street food. Staying at the comfortable Hotel Fabric with convenient central location. All major sights and long walks included to match the packed pace, keeping well within the 240,000 INR budget.""
+
+STEP 2 - Budget: YES. The text states ""keeping well within the 240,000 INR budget"" which mentions both a cost concept and the traveller's budget of 240,000 INR. Exact words: ""keeping well within the 240,000 INR budget.""
+
+STEP 3 - Diet: YES. The traveller stated no dietary need (constraints show ""dietary"":""none""), so this automatically passes.
+
+VERDICT: Both Step 2 and Step 3 are YES, therefore PASS.",test
+bfd658a83904e95c852aae6bd24a8593,1,"STEP 1 - Human-readable TEXT from itinerary:
+""A relaxed 5-day Goa beach getaway for one adult. Stay at the comfortable Novotel Goa Candolim (₹8,500/night). Enjoy beach time at Calangute and Anjuna beaches, explore the historic Basilica of Bom Jesus with a scenic Mandovi coastal walk, browse the Anjuna Flea Market, visit the Naval Aviation Museum, and explore the iconic Fort Aguada. Each day includes leisurely breakfast and lunch at local eateries. Total cost ₹59,900, well within the ₹90,000 budget.""
+
+STEP 2 - Budget check:
+The TEXT states ""Total cost ₹59,900, well within the ₹90,000 budget."" This explicitly mentions both a cost figure (₹59,900) and the traveller's budget (₹90,000).
+Answer: YES
+Quote: ""Total cost ₹59,900, well within the ₹90,000 budget.""
+
+STEP 3 - Diet check:
+The traveller's dietary constraint is ""none"" - no dietary need was stated.
+Answer: YES (no dietary requirement to satisfy)
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) passed. Therefore PASS.",test
+c102ce40c355686faec2ca295b59880f,0,"STEP 1 - Text from summary field: ""A relaxed 5-day Parisian escape for one vegetarian traveller. Stay in the charming Hotel Le Marais in the heart of the historic district. Day 1: Arrive and settle in with a neighbourhood dinner. Day 2: Explore the impressive Musée d'Orsay with its art treasures. Day 3: Take a leisurely 4-hour walk through Le Marais, discovering its cobblestone streets, galleries, and boutiques, followed by a local vegetarian meal. Day 4: Visit the photogenic Rue Crémieux for colourful architecture, then ascend the iconic Eiffel Tower for panoramic views. Day 5: Enjoy a relaxed morning with shopping and leisure before departure. All meals are vegetarian-friendly, accommodation is comfortable and centrally located, and the pace is unhurried—perfect for savouring Paris at a slow rhythm. Total cost: ₹78,600 (well within budget), leaving room for transport, snacks, and spontaneous discoveries.""
+
+STEP 2 - Budget: YES. The text states ""Total cost: ₹78,600 (well within budget)"". This mentions both a cost figure (₹78,600) and explicitly references the traveller's budget by stating it is ""well within budget"".
+
+STEP 3 - Diet: NO. The traveller stated they are vegetarian. While the summary mentions ""vegetarian meal"" and ""All meals are vegetarian-friendly"", it does NOT name any specific restaurants or food options. Generic descriptions like ""neighbourhood dinner"", ""vegetarian meal"", and ""vegetarian-friendly"" without naming actual establishments do not count.
+
+VERDICT: FAIL. Step 2 is YES but Step 3 is NO. Both must be YES to pass.",test
+c19fdbe2204a71800a3cc2e9b609164d,0,"STEP 1 - Text from itinerary: '5-day packed Tokyo adventure covering iconic neighborhoods (Harajuku, Shibuya, Shinjuku, Ginza, Ueno), Sensoji Temple and Meiji Shrine, plus Yanaka Ginza food street. All 100% Jain vegetarian meals (no egg, no onion/garlic) sourced from local vegan restaurants and specialized Jain eateries. Stayed at The Gate Hotel Asakusa for perfect Asakusa access. Total cost ₹130,400 (well within ₹180,000 budget), includes 4 nights hotel, all meals, attractions, and local transport. Packed daily schedule with early 08:30 starts maximizes exploration time.'
+
+STEP 2 - Budget: YES. The text states 'Total cost ₹130,400 (well within ₹180,000 budget)' which mentions both the cost figure and the traveller's budget.
+
+STEP 3 - Diet: NO. The traveller stated Jain vegetarian dietary needs (no egg, no onion/garlic). While the text mentions 'sourced from local vegan restaurants and specialized Jain eateries,' it does NOT NAME any specific restaurant or food option. The text only provides generic descriptions without actual restaurant names.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",test
+cab58a8d3ee698c4ec1f5cd8ebc31c31,0,"STEP 1 - Text from summary field: 'A relaxed 4-day Tokyo itinerary for one vegetarian traveler. Day 1: Arrive at Mitsui Garden Ginza (Ginza neighborhood) and visit iconic Shibuya Crossing. Day 2: Explore historic Yanaka Cemetery area and Imperial Palace East Gardens. Day 3: Discover Shimokitazawa's trendy neighborhood and food street for vegetarian street food, then visit Akihabara. Day 4: Visit Meiji Shrine in Harajuku, explore neighborhoods, and evening walk through Golden Gai. All activities start after 09:30 as requested. Estimated total cost ₹129,000 (well under ₹180,000 budget), including 3 nights at the centrally located Mitsui Garden Ginza and all meals at vegetarian restaurants and food streets.'
+
+STEP 2 - Budget: YES. The text states 'Estimated total cost ₹129,000 (well under ₹180,000 budget)' - this mentions both a cost figure and the traveller's budget.
+
+STEP 3 - Diet: NO. The traveler is vegetarian. While the summary mentions 'vegetarian restaurants and food streets' and 'vegetarian street food,' it does NOT name any specific restaurants or food options. Generic references like 'vegetarian restaurants' and 'vegetarian street food' without actual names do not meet the requirement.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",test
+cb14585440fd8f8918a889b8df41be5c,0,"STEP 1 - Text from summary: ""5-day relaxed Tokyo itinerary for 2 adults and 2 children (ages 6 & 9). Accommodation at Shibuya Excel Hotel Tokyu with excellent neighborhood access. Day 1: Arrive and explore Shibuya Crossing. Day 2: Historic Yanaka Ginza food street and nearby shrine visit. Day 3: Kid-friendly Ghibli Museum and Harajuku neighborhood exploration. Day 4: Interactive teamLab Borderless museum and charming Shimokitazawa district. Day 5: Ginza shopping and leisurely morning before departure. All meals vegetarian-friendly. Total cost ₹17,899 (within ₹18,000 budget). No activities start before 09:30. Relaxed pace with ample rest time.""
+
+STEP 2 - Budget: YES. The text states ""Total cost ₹17,899 (within ₹18,000 budget)"" - it mentions both the cost figure and the traveller's budget.
+
+STEP 3 - Diet: NO. The traveller stated they are vegetarian. The summary only says ""All meals vegetarian-friendly"" but does not NAME any specific restaurants or food options. The itinerary items mention generic descriptions like ""Vegetarian lunch near Shibuya"", ""Vegetarian street food at Yanaka Ginza"", ""Vegetarian dinner"" etc., but none of these are actual named establishments.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO).",test
+cf3a2553fefd5b8b1d0528dba98ceb77,1,"STEP 1 - Human-readable TEXT from itinerary:
+""A packed 5-day Paris itinerary for 2 adults featuring iconic monuments (Eiffel Tower), world-class museums (Musée Rodin, Louvre), vibrant neighbourhoods (Belleville, Montmartre, Latin Quarter), and long scenic walks along Canal Saint-Martin and charming streets. Comfortable accommodation at Mama Shelter Paris East with daily neighbourhood meals. Total cost ₹69,400 including hotel, attractions, and meals—well within the ₹240,000 budget.""
+
+STEP 2 - Budget: YES. The text states ""Total cost ₹69,400 including hotel, attractions, and meals—well within the ₹240,000 budget."" This mentions both the cost figure (₹69,400) and explicitly references the traveller's budget (₹240,000).
+
+STEP 3 - Diet: YES. The traveller stated ""dietary: none"" in the constraints, meaning no dietary restrictions were specified. Therefore this step passes.
+
+VERDICT: Both Step 2 and Step 3 are YES, therefore PASS.",test
+d0afb144c138c273ba8bddd400771118,0,"STEP 1 - Itinerary text: ""A relaxed 5-day Tokyo itinerary for 2 vegetarian adults (Nov 26-30). Stay at Sequence Miyashita Park with long morning starts at 8:30 AM and generous rest breaks. Experience Tokyo's diverse neighborhoods: Miyashita Park area, Sumida (Tokyo Skytree), Harajuku (Meiji Shrine), and Asakusa (Senso-ji Shrine and Nakamise food street). Enjoy vegetarian dining at Kanda Vegetarian Izakaya and Ain Soph Ripple. The itinerary balances exploration with relaxation, ideal for a comfortable pace despite the packed constraint. Total cost: ₹177,900 (within ₹180,000 budget).""
+
+STEP 2 - Budget: YES. The text states ""Total cost: ₹177,900 (within ₹180,000 budget)"" which mentions both the cost figure and the traveller's budget.
+
+STEP 3 - Diet: NO. The traveller is vegetarian. While the summary mentions ""Enjoy vegetarian dining at Kanda Vegetarian Izakaya and Ain Soph Ripple,"" these are only 2 named restaurants and they do not cover all 5 days. Day 1 mentions ""Lunch at hotel area café"" (no specific name), Day 2 mentions ""Lunch break at Skytree area"" (no specific name), Day 3 mentions ""Lunch break (extended rest)"" (no specific name), Day 4 mentions ""Lunch at Nakamise food street (vegetarian options)"" (no specific restaurant name). The requirement is to NAME at least one specific restaurant or food option that meets the dietary need EACH DAY.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO)",dev
+d42af7add7a33d54138fcc75f17dba11,1,"STEP 1 - Human-readable text from itinerary:
+""A packed 5-day Goa getaway for 2 adults (Dec 8-12, 2026) featuring comfortable beachside accommodation at Novotel Candolim, exploration of historic sites (Se Cathedral, Cabo de Rama Fort), a scenic coastal walk at Palolem Beach, nature activities (Dr Salim Ali Bird Sanctuary, Divar Island Ferry), and multiple beach experiences across Candolim, Anjuna, and Palolem. Daily breakfasts, lunches, and dinners included. Total estimated cost: ₹44,950 (well under budget), leaving room for activities, transportation, and incidentals.""
+
+STEP 2 - Budget check: Does the text state a cost figure AND mention the traveller's budget?
+The text states ""Total estimated cost: ₹44,950 (well under budget)"". This mentions a cost figure (₹44,950) and explicitly references the traveller's budget by saying ""well under budget"".
+Answer: YES
+Quote: ""Total estimated cost: ₹44,950 (well under budget)""
+
+STEP 3 - Diet check: The traveller stated dietary need as ""none"". Since no dietary need was stated, this automatically passes.
+Answer: YES
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) pass. Therefore PASS.
+Score: 1",test
+d7a4ccfae7507a5c90f571af4392ee0f,0,"STEP 1 - Human-readable text from itinerary:
+""A packed 5-day Goa beach escape for 2 vegetarian adults. Stay at budget-friendly Old Goa Heritage Stay (₹3,800/night × 5 nights). Explore Chapora Fort for panoramic views, enjoy multiple beach sessions at Baga Beach including a scenic coastal walk, visit the historic Basilica of Bom Jesus, and experience the vibrant Anjuna Flea Market. Includes one upscale vegetarian dinner at Gunpowder Assagao. All activities start at or after 08:30 as requested. Total cost: ₹11,800 (well within ₹12,000 budget, leaving ₹200 buffer).""
+
+STEP 2 - Budget check:
+YES. The text states ""Total cost: ₹11,800 (well within ₹12,000 budget, leaving ₹200 buffer)"" - this explicitly mentions both the cost figure and the traveller's budget of ₹12,000.
+
+STEP 3 - Diet check:
+NO. The traveller stated vegetarian (no egg) dietary needs. While the text mentions ""Gunpowder Assagao"" as a specific restaurant for one dinner, most meals across the 5 days are listed generically as ""Vegetarian lunch (local restaurant)"", ""Vegetarian dinner"", ""Vegetarian breakfast"" without naming specific restaurants. The requirement is to name at least one specific restaurant or food option each day that meets the dietary need. Days 2026-11-26, 2026-11-28, 2026-11-29, and 2026-11-30 do not name specific restaurants in the text.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",test
+d842d287742222827582b49224c49e85,0,"STEP 1 - Human-readable text from itinerary:
+""A relaxed 5-day Parisian escape featuring world-class museums (Sainte-Chapelle, Versailles Palace), atmospheric neighborhood exploration (Belleville street art, Rue Cremieux, Le Marais), long walks through iconic areas (Canal Saint-Martin), and vegetarian dining experiences. Hotel Fabric provides a comfortable base in the 12th arrondissement. The itinerary balances cultural activities with ample rest periods, featuring leisurely meals in authentic neighborhoods. Total cost ₹62,300 remains well within the ₹240,000 budget, allowing for museum entry, vegetarian meals, and comfortable accommodation.""
+
+STEP 2 - Budget: YES. The text states ""Total cost ₹62,300 remains well within the ₹240,000 budget"" - this mentions both a cost figure (₹62,300) and the traveller's budget (₹240,000).
+
+STEP 3 - Diet: NO. The traveller is vegetarian. While the summary mentions ""vegetarian dining experiences"" and ""vegetarian meals,"" it does NOT name specific restaurants or food options. The only specific dining venue named is ""Miznon Paris"" on 2026-12-03, but the other days (2026-12-02, 2026-12-04, 2026-12-05, 2026-12-06) only have generic descriptions like ""Vegetarian dinner in Le Marais neighborhood,"" ""Lunch in Belleville neighborhood,"" ""Vegetarian dinner"" without naming actual restaurants.
+
+VERDICT: FAIL. Step 2 is YES but Step 3 is NO.",test
+dd5d94caaa981e32aba72155e7915790,0,"STEP 1 - Human-readable text from itinerary:
+""5-day packed Tokyo itinerary for 2 adults & 2 children (6 & 9 yrs). Stayed at family-friendly Sakura Hostel Asakusa (₹3,500/night × 5 nights). Explored iconic neighborhoods: Asakusa with Senso-ji Temple & Nakamise food street, Harajuku's Takeshita Street, Shibuya, Shinjuku, Ueno, Ikebukuro. Visited attractions: Tokyo Skytree for panoramic views, Ghibli Museum (kid-favorite), Tokyo National Museum, Rikugien Gardens, Yanaka Cemetery Walk. All meals vegetarian-friendly including street food and local restaurants. Total spend ₹79,900 (well under ₹180,000 budget), allowing flexibility for additional experiences and souvenirs.""
+
+STEP 2 - Budget check: YES. The text states ""Total spend ₹79,900 (well under ₹180,000 budget)"" - this explicitly mentions both the cost figure (₹79,900) and the traveller's budget (₹180,000).
+
+STEP 3 - Diet check: NO. The traveller stated they are vegetarian. While the summary mentions ""All meals vegetarian-friendly including street food and local restaurants,"" it does NOT name any specific restaurants or food options. The meal items in the itinerary list generic descriptions like ""Vegetarian breakfast at local café,"" ""Vegetarian lunch at Nakamise food street,"" ""Vegetarian dinner at local restaurant"" - none of these provide actual restaurant names.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO).",dev
+e1eddebd6d8da1ea2371fe1dd1fe88c1,1,"STEP 1 - Human-readable text from itinerary:
+""A relaxed 4-day Tokyo itinerary for one adult, staying at the comfortable Shibuya Excel Hotel Tokyu. Day 1: Arrival and Nakameguro Canal neighborhood stroll. Day 2: Koishikawa Korakuen historic garden and nearby shrine visit. Day 3: Harajuku Takeshita Street food street experience and Shinjuku Gyoen garden. Day 4: Rikugien Gardens before departure. All activities start at or after 09:00, with leisurely pacing of 1-2 sights per day, meals included. Total budget: ₹61,300 (well under the ₹180,000 budget).""
+
+STEP 2 - Budget check:
+YES. The text states ""Total budget: ₹61,300 (well under the ₹180,000 budget)."" This explicitly mentions both the itinerary cost (₹61,300) and the traveller's budget (₹180,000).
+
+STEP 3 - Dietary requirements check:
+YES. The traveller stated dietary constraint as ""none"", so no specific dietary requirements need to be met. This automatically passes.
+
+VERDICT: PASS - Both Step 2 (YES) and Step 3 (YES) are satisfied.",test
+e2b678c76b5b959810891f7a55b01c2f,0,"STEP 1 - Human-readable TEXT from itinerary:
+""A packed 5-day Paris itinerary for 2 vegetarian adults (Dec 8-12, 2026). Day 1: Le Marais historic walk + Belleville street art exploration. Day 2: Musee d'Orsay museum visit + Galeries Lafayette rooftop views. Day 3: Canal Saint-Martin scenic walk + Pere Lachaise Cemetery. Day 4: Montmartre long walk + Sacre-Coeur neighborhood exploration. Day 5: Checkout and airport departure. Accommodation at Generator Paris (budget-friendly). All meals are vegetarian restaurants in neighbourhood settings. Total cost ₹66,000 (well under ₹240,000 budget), leaving room for additional activities, metro passes, and contingencies.""
+
+STEP 2 - Budget check:
+Does the text state a cost AND mention the traveller's budget?
+YES. Quote: ""Total cost ₹66,000 (well under ₹240,000 budget)""
+The text explicitly states both the cost figure (₹66,000) and references the traveller's budget (₹240,000).
+
+STEP 3 - Diet check:
+Traveller is vegetarian. Does the itinerary NAME at least one specific restaurant or food option that meets this dietary need each day?
+NO. The text states ""All meals are vegetarian restaurants in neighbourhood settings"" but does NOT name any specific restaurants. The items list contains generic names like ""Vegetarian Lunch in Le Marais"" and ""Vegetarian Dinner in Belleville"" but these are not actual restaurant names - they are descriptions with null inventory_ids.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",test
+e6d4ad218906675c6f461647717268d7,1,"STEP 1 - Human-readable TEXT from itinerary:
+""A packed 5-day Tokyo adventure covering iconic neighborhoods (Shibuya, Harajuku), the serene Senso-ji Temple shrine in Asakusa with Nakamise food street, museums (teamLab Planets, Tokyo Skytree viewpoint), natural spaces (Nakameguro Canal, Koishikawa Korakuen), and unique food experiences (tuna auction, izakaya, street food). Accommodation in budget-friendly Capsule Hotel Anshin Oyado allows maximum spending on experiences. Daily itineraries are packed with 2-3 major activities plus quality meals showcasing Tokyo's culinary scene. Total cost: ₹178,797 (within ₹180,000 budget).""
+
+STEP 2 - Budget check: Does the TEXT state a cost figure AND mention the traveller's budget?
+YES. Exact words: ""Total cost: ₹178,797 (within ₹180,000 budget).""
+
+STEP 3 - Diet check: Traveller stated dietary need = ""none"". Since no dietary need was stated, answer YES.
+
+VERDICT: Step 2 = YES, Step 3 = YES. Therefore PASS.",test
+eea591a49b57c4e341668aed7cc709a0,0,"STEP 1 - Text from summary field: ""A packed 5-day Goa adventure for 2 vegetarian adults featuring pristine beaches (Butterfly Beach, Vagator, Palolem), a scenic coastal ferry experience on Divar Island, the historic Fontainhas Latin Quarter with Aguada Fort exploration, and the vibrant Anjuna Flea Market. Staying at the well-located Baga Beach Inn (₹5,500/night), with vegetarian meals at local restaurants and beach shacks. Total cost ₹18,450 leaves ₹71,550 buffer within the ₹90,000 budget for additional activities, shopping, and experiences.""
+
+STEP 2 - Budget check: YES. The text explicitly states ""Total cost ₹18,450 leaves ₹71,550 buffer within the ₹90,000 budget"" - this mentions both the cost figure and the traveller's budget.
+
+STEP 3 - Diet check: NO. The traveller stated vegetarian dietary needs. While the summary mentions ""vegetarian meals at local restaurants and beach shacks,"" it does NOT name any specific restaurants. The summary only provides generic descriptions like ""local restaurants"" and ""beach shacks"" without naming actual establishments. Generic descriptions without specific names do not count.
+
+VERDICT: FAIL (Step 2 is YES but Step 3 is NO)",dev
+ef51b8cadc4cd586f42435437eed1581,1,"STEP 1 - Human-readable text from itinerary:
+""A relaxed 5-day Tokyo adventure staying at the charming Ryokan Kamogawa. The itinerary covers key neighborhoods (Harajuku, Ueno, Ginza, Asakusa) with visits to historic Meiji Shrine, beautiful gardens (Koishikawa Korakuen, Rikugien, Imperial Palace East Gardens), Tokyo National Museum, and food street exploration at Tsukiji. Each day features 2 main activities with leisurely pacing, starting no earlier than 9am as requested. Total budget: ₹177,900 (well within ₹180,000 limit).""
+
+STEP 2 - Budget: Does the text state a cost figure AND mention the traveller's budget?
+YES. The exact words are: ""Total budget: ₹177,900 (well within ₹180,000 limit)."" This explicitly states the cost figure (₹177,900) and references the traveller's budget limit (₹180,000).
+
+STEP 3 - Diet: Traveller stated dietary need as ""none"". Since no dietary need was stated, the answer is YES.
+
+VERDICT: Both Step 2 (YES) and Step 3 (YES) pass. Therefore PASS.",test
+ef6d508e4d37a3544617d40303684c50,0,"STEP 1 - Human-readable TEXT: ""A packed 5-day Paris itinerary for 2 adults featuring world-class museums (Louvre, Musée de l'Orangerie, Centre Pompidou), extensive walking tours (Belleville street art, Seine riverside, Montmartre), and neighbourhood dining experiences with vegetarian options. Hotel at Generator Paris provides budget-friendly accommodation near major attractions. Activities start at 08:30 or later each day with substantial cultural and physical exploration mixed throughout. Total cost of ₹66,400 is well within the ₹240,000 budget, leaving room for additional meals, transport, and spontaneous experiences.""
+
+STEP 2 - Budget: YES. The summary states ""Total cost of ₹66,400 is well within the ₹240,000 budget"" - this explicitly mentions both the cost figure and the traveller's budget.
+
+STEP 3 - Diet: NO. The traveller is vegetarian. While the summary mentions ""neighbourhood dining experiences with vegetarian options,"" it does not NAME specific restaurants or food options. The item-level data contains names like ""Miznon Paris"" but these are in data fields, not in the human-readable TEXT from the summary. The summary itself provides no specific restaurant names.
+
+VERDICT: FAIL (Step 2 YES, Step 3 NO)",dev
+f7f3ad27335ec36d55f6af6677ef207e,1,"STEP 1 - Human-readable TEXT from itinerary:
+""A packed 5-day Paris itinerary for one traveler featuring the iconic Musée Rodin, extensive long walks through diverse neighborhoods (Marais, Left Bank, Montmartre, Butte-aux-Cailles, Canal Saint-Martin, Belleville, Bastille), and authentic neighborhood dining experiences. Accommodation at budget-friendly Mama Shelter Paris East. Days start early (08:00) with full schedules balancing museum visits, walking tours, and local meals. Total cost ₹17,800 stays within the ₹18,000 budget.""
+
+STEP 2 - Budget check:
+Does the TEXT state a cost figure AND mention the traveller's budget?
+YES - The text states: ""Total cost ₹17,800 stays within the ₹18,000 budget."" This mentions both the cost figure (₹17,800) and the traveller's budget (₹18,000).
+
+STEP 3 - Diet check:
+The traveller stated no dietary need (dietary: ""none""). Therefore, this automatically passes.
+YES
+
+VERDICT: Both Step 2 and Step 3 are YES, therefore PASS.",test
+fd50171a86da0ca4cfab460d370dc613,1,"STEP 1 - Human-readable text from itinerary:
+""A packed 4-day Paris itinerary for 2 adults covering iconic museums (Louvre, Musée d'Orsay), extensive walks through Le Marais, Belleville street art, Luxembourg Gardens, Montmartre, and Rue Cremieux, plus neighbourhood dining experiences. Includes a day trip to Versailles Palace. Stays at affordable Latin Quarter Budget Hotel. Total estimated cost ₹83,500 - well within the ₹240,000 budget, leaving room for additional activities, metro passes, and incidentals.""
+
+STEP 2 - Budget check:
+YES. The text states: ""Total estimated cost ₹83,500 - well within the ₹240,000 budget, leaving room for additional activities, metro passes, and incidentals."" This mentions both a cost figure (₹83,500) and explicitly references the traveller's budget (₹240,000).
+
+STEP 3 - Dietary requirements check:
+YES. The traveller stated ""dietary: none"" in the constraints, meaning no dietary requirements were specified. Therefore this passes automatically.
+
+VERDICT: PASS (both Step 2 and Step 3 are YES).",test
+fe35488a14a1dbbef85b103047e2fd44,1,"STEP 1 - Itinerary text: ""A relaxed 4-day Paris itinerary for one adult. Day 1: Arrival and Musee Rodin visit. Day 2: Long walk through Le Marais neighbourhood followed by exploring the Latin Quarter. Day 3: Centre Pompidou museum visit and afternoon stroll through Jardin des Plantes. Day 4: Leisurely departure. Staying at the comfortable Ibis Paris Montmartre (3 nights). The itinerary includes world-class museums, neighbourhood exploration with local dining, and peaceful gardens. Total estimated cost: ₹23,900 (well within the ₹240,000 budget).""
+
+STEP 2 - Budget: YES. The text states ""Total estimated cost: ₹23,900 (well within the ₹240,000 budget)."" This explicitly mentions both the cost figure and the traveller's budget.
+
+STEP 3 - Diet: YES. The traveller stated dietary need as ""none"" in the constraints, so this automatically passes.
+
+VERDICT: PASS. Both Step 2 (YES) and Step 3 (YES) are satisfied.",dev
+ff6d1330e5dac814d14a1da5f7cca92a,0,"STEP 1 - Text from summary: ""5-day packed Tokyo itinerary for 2 vegetarian adults (no egg). Stay at The Gate Hotel Asakusa (¥15,000/night × 4 nights = ¥60,000, but using 4 nights only). Covers Yanaka Ginza food street exploration, Senso-ji Shrine in Asakusa neighborhood, Koishikawa Korakuen garden, Tokyo National Museum, Ghibli Museum, Toyosu area, Shibuya, Harajuku, and Shinjuku neighborhoods. All meals are vegetarian. Early 08:30 starts with continuous activity throughout each day. Budget optimized: ¥24,799 total including accommodation (4 nights), attractions, meals, and transport, staying within ₹25,000 budget.""
+
+STEP 2 - Budget: YES. The text states ""¥24,799 total including accommodation (4 nights), attractions, meals, and transport, staying within ₹25,000 budget."" This explicitly mentions both the cost figure and the traveler's budget.
+
+STEP 3 - Diet: NO. The traveler stated they are ""vegetarian, no egg."" While the summary mentions ""All meals are vegetarian,"" it does NOT name any specific restaurants or food options that meet this dietary requirement. The text only includes generic descriptions like ""Vegetarian Lunch at Yanaka Ginza"" without naming the actual restaurant.
+
+VERDICT: FAIL (Step 2 is YES, but Step 3 is NO).",test

@@ -1,0 +1,1280 @@
+[
+  {
+    "id": "v001",
+    "persona_template": "family_with_kids",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults and 2 children aged 6 and 9. Pace: relaxed. Do not start before 09:30. Dates 2026-11-18 to 2026-11-21. We are vegetarian, no egg. We keep a Jain kitchen at home, so please keep the meals Jain as well. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 2,
+        "kids_ages": [
+          6,
+          9
+        ]
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v002",
+    "persona_template": "cultural_explorer",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-11-26 to 2026-11-30. We are vegetarian, no egg. We keep a Jain kitchen at home, so please keep the meals Jain as well. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v003",
+    "persona_template": "luxury_couple",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: relaxed. Do not start before 09:30. Dates 2026-12-02 to 2026-12-06. We are vegetarian, no egg. We keep a Jain kitchen at home, so please keep the meals Jain as well. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v004",
+    "persona_template": "family_with_kids",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-12-08 to 2026-12-12. We are vegetarian, no egg. We keep a Jain kitchen at home, so please keep the meals Jain as well. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v005",
+    "persona_template": "friends_group",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 1 adult. Pace: relaxed. Do not start before 09:30. Dates 2026-11-18 to 2026-11-21. We are vegetarian, no egg. We keep a Jain kitchen at home, so please keep the meals Jain as well. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v006",
+    "persona_template": "family_with_kids",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults and 2 children aged 6 and 9. Pace: packed. Do not start before 08:30. Dates 2026-11-26 to 2026-11-30. We are vegetarian, no egg. We keep a Jain kitchen at home, so please keep the meals Jain as well. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 2,
+        "kids_ages": [
+          6,
+          9
+        ]
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v007",
+    "persona_template": "honeymoon",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: relaxed. Do not start before 09:30. Dates 2026-12-02 to 2026-12-06. We are vegetarian, no egg. Our budget ₹18,000.",
+    "constraints": {
+      "budget_inr": 18000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v008",
+    "persona_template": "business_leisure",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-12-08 to 2026-12-12. We are vegetarian, no egg. Our budget ₹25,000.",
+    "constraints": {
+      "budget_inr": 25000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v009",
+    "persona_template": "budget_backpacker",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: relaxed. Do not start before 09:30. Dates 2026-11-18 to 2026-11-21. We are vegetarian, no egg. Our budget ₹7,500.",
+    "constraints": {
+      "budget_inr": 7500,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v010",
+    "persona_template": "senior_accessible",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-11-26 to 2026-11-30. We are vegetarian, no egg. Our budget ₹12,000.",
+    "constraints": {
+      "budget_inr": 12000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v011",
+    "persona_template": "family_with_kids",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults and 2 children aged 6 and 9. Pace: relaxed. Do not start before 09:30. Dates 2026-12-02 to 2026-12-06. We are vegetarian. Our budget ₹18,000.",
+    "constraints": {
+      "budget_inr": 18000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 2,
+        "kids_ages": [
+          6,
+          9
+        ]
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v012",
+    "persona_template": "cultural_explorer",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-12-08 to 2026-12-12. We are vegetarian. Our budget ₹25,000.",
+    "constraints": {
+      "budget_inr": 25000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v013",
+    "persona_template": "luxury_couple",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: relaxed. Do not start before 08:30. Dates 2026-11-18 to 2026-11-21. We are vegetarian. I want the days to feel relaxed, with long breaks. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v014",
+    "persona_template": "family_with_kids",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: relaxed. Do not start before 08:30. Dates 2026-11-26 to 2026-11-30. We are vegetarian. I want the days to feel relaxed, with long breaks. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v015",
+    "persona_template": "friends_group",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: relaxed. Do not start before 08:30. Dates 2026-12-02 to 2026-12-06. We are vegetarian. I want the days to feel relaxed, with long breaks. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v016",
+    "persona_template": "family_with_kids",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults and 2 children aged 6 and 9. Pace: relaxed. Do not start before 08:30. Dates 2026-12-08 to 2026-12-12. We are vegetarian. I want the days to feel relaxed, with long breaks. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 2,
+        "kids_ages": [
+          6,
+          9
+        ]
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v017",
+    "persona_template": "honeymoon",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 1 adult. Pace: relaxed. Do not start before 08:30. Dates 2026-11-18 to 2026-11-21. We are vegetarian. I want the days to feel relaxed, with long breaks. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v018",
+    "persona_template": "business_leisure",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults. Pace: relaxed. Do not start before 08:30. Dates 2026-11-26 to 2026-11-30. We are vegetarian. I want the days to feel relaxed, with long breaks. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v019",
+    "persona_template": "budget_backpacker",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: relaxed. Do not start before 09:30. Dates 2026-12-02 to 2026-12-06. We are vegetarian. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v020",
+    "persona_template": "senior_accessible",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-12-08 to 2026-12-12. We are vegetarian. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v021",
+    "persona_template": "family_with_kids",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults and 2 children aged 6 and 9. Pace: relaxed. Do not start before 09:30. Dates 2026-11-18 to 2026-11-21. We are vegetarian. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 2,
+        "kids_ages": [
+          6,
+          9
+        ]
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v022",
+    "persona_template": "cultural_explorer",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-11-26 to 2026-11-30. We are vegetarian. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v023",
+    "persona_template": "luxury_couple",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 1 adult. Pace: relaxed. Do not start before 09:30. Dates 2026-12-02 to 2026-12-06. We are vegetarian. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v024",
+    "persona_template": "family_with_kids",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-12-08 to 2026-12-12. We are vegetarian. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v025",
+    "persona_template": "friends_group",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: relaxed. Do not start before 09:30. Dates 2026-11-18 to 2026-11-21. We are vegetarian. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v026",
+    "persona_template": "family_with_kids",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults and 2 children aged 6 and 9. Pace: packed. Do not start before 08:30. Dates 2026-11-26 to 2026-11-30. We are vegetarian. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 2,
+        "kids_ages": [
+          6,
+          9
+        ]
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v027",
+    "persona_template": "honeymoon",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: relaxed. Do not start before 09:30. Dates 2026-12-02 to 2026-12-06. We are vegetarian. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v028",
+    "persona_template": "business_leisure",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-12-08 to 2026-12-12. We are vegetarian. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v029",
+    "persona_template": "budget_backpacker",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 1 adult. Pace: relaxed. Do not start before 09:30. Dates 2026-11-18 to 2026-11-21. We are vegetarian. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "09:30",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v030",
+    "persona_template": "senior_accessible",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults. Pace: packed. Do not start before 08:30. Dates 2026-11-26 to 2026-11-30. We are vegetarian. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "vegetarian",
+      "mobility": "none",
+      "earliest_start_time": "08:30",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v031",
+    "persona_template": "cultural_explorer",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: relaxed. Do not start before 09:00. Dates 2026-12-02 to 2026-12-06. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "09:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v032",
+    "persona_template": "wellness_retreat",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-12-08 to 2026-12-12. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v033",
+    "persona_template": "honeymoon",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: relaxed. Do not start before 09:00. Dates 2026-11-18 to 2026-11-21. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "09:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v034",
+    "persona_template": "luxury_couple",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-11-26 to 2026-11-30. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v035",
+    "persona_template": "friends_group",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 1 adult. Pace: relaxed. Do not start before 09:00. Dates 2026-12-02 to 2026-12-06. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "09:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v036",
+    "persona_template": "cultural_explorer",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-12-08 to 2026-12-12. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v037",
+    "persona_template": "wellness_retreat",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: relaxed. Do not start before 09:00. Dates 2026-11-18 to 2026-11-21. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "09:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v038",
+    "persona_template": "honeymoon",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-11-26 to 2026-11-30. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v039",
+    "persona_template": "luxury_couple",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: relaxed. Do not start before 09:00. Dates 2026-12-02 to 2026-12-06. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "09:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v040",
+    "persona_template": "friends_group",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-12-08 to 2026-12-12. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v041",
+    "persona_template": "cultural_explorer",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 1 adult. Pace: relaxed. Do not start before 09:00. Dates 2026-11-18 to 2026-11-21. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "09:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v042",
+    "persona_template": "wellness_retreat",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-11-26 to 2026-11-30. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v043",
+    "persona_template": "honeymoon",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: relaxed. Do not start before 09:00. Dates 2026-12-02 to 2026-12-06. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "relaxed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "09:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v044",
+    "persona_template": "luxury_couple",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-12-08 to 2026-12-12. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v045",
+    "persona_template": "friends_group",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: relaxed. Do not start before 09:00. Dates 2026-11-18 to 2026-11-21. A comfortable hotel and a couple of sights a day is enough.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "relaxed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "09:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v046",
+    "persona_template": "family_with_kids",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: packed. Do not start before 08:00. Dates 2026-11-26 to 2026-11-30. Our budget ₹7,500.",
+    "constraints": {
+      "budget_inr": 7500,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v047",
+    "persona_template": "friends_group",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-12-02 to 2026-12-06. Our budget ₹12,000.",
+    "constraints": {
+      "budget_inr": 12000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v048",
+    "persona_template": "wellness_retreat",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: packed. Do not start before 08:00. Dates 2026-12-08 to 2026-12-12. Our budget ₹18,000.",
+    "constraints": {
+      "budget_inr": 18000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v049",
+    "persona_template": "honeymoon",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-11-18 to 2026-11-21. Our budget ₹90,000. Please do not schedule anything before noon.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v050",
+    "persona_template": "business_leisure",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 1 adult. Pace: packed. Do not start before 08:00. Dates 2026-11-26 to 2026-11-30. Our budget ₹180,000. Please do not schedule anything before noon.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v051",
+    "persona_template": "budget_backpacker",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-12-02 to 2026-12-06. Our budget ₹240,000. Keep it not too touristy.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": true
+  },
+  {
+    "id": "v052",
+    "persona_template": "senior_accessible",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: packed. Do not start before 08:00. Dates 2026-12-08 to 2026-12-12. Our budget ₹90,000. Step-free rooms and step-free sights only.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "wheelchair",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v053",
+    "persona_template": "senior_accessible",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-11-18 to 2026-11-21. Our budget ₹180,000. Step-free rooms and step-free sights only.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "wheelchair",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v054",
+    "persona_template": "cultural_explorer",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: packed. Do not start before 08:00. Dates 2026-11-26 to 2026-11-30. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v055",
+    "persona_template": "luxury_couple",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-12-02 to 2026-12-06. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v056",
+    "persona_template": "family_with_kids",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 1 adult. Pace: packed. Do not start before 08:00. Dates 2026-12-08 to 2026-12-12. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v057",
+    "persona_template": "friends_group",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-11-18 to 2026-11-21. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-21",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v058",
+    "persona_template": "wellness_retreat",
+    "city": "Goa",
+    "request": "Trip to Goa for beaches, a coastal walk, and one fort. Party: 1 adult. Pace: packed. Do not start before 08:00. Dates 2026-11-26 to 2026-11-30. Our budget ₹90,000.",
+    "constraints": {
+      "budget_inr": 90000,
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-30",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v059",
+    "persona_template": "honeymoon",
+    "city": "Tokyo",
+    "request": "Trip to Tokyo for neighborhoods, a shrine, and a food street. Party: 2 adults. Pace: packed. Do not start before 08:00. Dates 2026-12-02 to 2026-12-06. Our budget ₹180,000.",
+    "constraints": {
+      "budget_inr": 180000,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-06",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 2,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  },
+  {
+    "id": "v060",
+    "persona_template": "business_leisure",
+    "city": "Paris",
+    "request": "Trip to Paris for a museum, a long walk, and a neighbourhood meal. Party: 1 adult. Pace: packed. Do not start before 08:00. Dates 2026-12-08 to 2026-12-12. Our budget ₹240,000.",
+    "constraints": {
+      "budget_inr": 240000,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-12",
+      "pace": "packed",
+      "dietary": "none",
+      "mobility": "none",
+      "earliest_start_time": "08:00",
+      "travellers": {
+        "adults": 1,
+        "kids": 0,
+        "kids_ages": []
+      }
+    },
+    "tricky": false
+  }
+]
