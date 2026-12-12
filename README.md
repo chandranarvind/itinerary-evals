@@ -1,5 +1,17 @@
 # itinerary-evals
 
+![Itinerary evals at a glance: 100 traces read, failure taxonomy, automated checks, LLM judge, release gate passed](figures/at-a-glance.svg)
+
+**In plain English:** a pre-launch evaluation loop for an AI trip planner: find how it fails, measure it automatically, and ship only when the checks pass.
+
+**Why it matters**
+- **Grounded in real failures:** 100 traces read by hand; the top failure was invented hotels.
+- **Honest about the judge:** agreement with human labels reached kappa 0.515 against a 0.6 target, so it monitors but does not gate.
+- **Clear go/no-go:** prompt v5 passed a 30-trip gate with every check at 1.000.
+
+---
+
+
 A pre-traffic evaluation loop for a GenAI trip planner, built "look first": I read every trace before writing a single metric. Langfuse handles tracing, scores, datasets, prompts and experiments; Claude Haiku generates the itineraries.
 
 ## The problem

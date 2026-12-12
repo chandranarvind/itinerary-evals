@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="t d">
+  <title id="t">Evaluation before launch: a release gate for a GenAI trip planner</title>
+  <desc id="d">Five steps: read 100 traces by hand (13 failed), build a failure taxonomy (top failure: invented hotels), 3 automated checks, an LLM judge validated against human labels, and a release gate. Prompt v4 vs v5 on 100 test cases: output parses 96/100 to 99/100, hotels exist 95/96 to 98/99, within budget 96/96 to 99/99. Judge agreement kappa rose from 0.145 to 0.515 against a 0.6 target, so the judge monitors but does not gate yet.</desc>
+  <style>
+    text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 28px; font-weight: 700; fill: #FFFFFF; }
+    .subtitle { font-size: 16px; fill: #AFC0DD; }
+    .num { font-size: 14px; font-weight: 700; fill: #0B1A33; }
+    .step { font-size: 16px; font-weight: 700; fill: #FFFFFF; }
+    .stepsub { font-size: 13px; fill: #C9D5EA; }
+    .cardhead { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+    .colhead { font-size: 13px; font-weight: 700; fill: #8FA3C7; letter-spacing: 0.4px; }
+    .rowlbl { font-size: 16px; fill: #DCE4F2; }
+    .v4 { font-size: 20px; font-weight: 700; fill: #AFC0DD; }
+    .v5 { font-size: 20px; font-weight: 700; fill: #34D3B4; }
+    .kold { font-size: 30px; font-weight: 700; fill: #AFC0DD; }
+    .knew { font-size: 30px; font-weight: 700; fill: #34D3B4; }
+    .tick { font-size: 12px; fill: #8FA3C7; }
+    .ctext { font-size: 14px; fill: #DCE4F2; }
+    .foot { font-size: 12.5px; fill: #8FA3C7; }
+  </style>
+  <rect width="1200" height="500" fill="#0B1A33"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#34D3B4"/>
+
+  <text class="title" x="40" y="56">Evaluation before launch: a release gate for a GenAI trip planner</text>
+  <text class="subtitle" x="40" y="86">From hand-read traces to an automated ship or no-ship decision on each prompt version</text>
+
+  <!-- flow: 5 boxes, width 200, gap 30 -->
+  <g>
+    <rect x="40" y="108" width="200" height="122" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+    <circle cx="66" cy="134" r="13" fill="#34D3B4"/><text class="num" x="66" y="139" text-anchor="middle">1</text>
+    <text class="step" x="58" y="174">Read 100 traces</text>
+    <text class="stepsub" x="58" y="196">Read by hand:</text>
+    <text class="stepsub" x="58" y="214">13 of 100 failed</text>
+
+    <rect x="270" y="108" width="200" height="122" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+    <circle cx="296" cy="134" r="13" fill="#34D3B4"/><text class="num" x="296" y="139" text-anchor="middle">2</text>
+    <text class="step" x="288" y="174">Failure taxonomy</text>
+    <text class="stepsub" x="288" y="196">Top failure:</text>
+    <text class="stepsub" x="288" y="214">invented hotels</text>
+
+    <rect x="500" y="108" width="200" height="122" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+    <circle cx="526" cy="134" r="13" fill="#34D3B4"/><text class="num" x="526" y="139" text-anchor="middle">3</text>
+    <text class="step" x="518" y="174">3 automated checks</text>
+    <text class="stepsub" x="518" y="196">Parses, hotels exist,</text>
+    <text class="stepsub" x="518" y="214">within budget</text>
+
+    <rect x="730" y="108" width="200" height="122" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+    <circle cx="756" cy="134" r="13" fill="#34D3B4"/><text class="num" x="756" y="139" text-anchor="middle">4</text>
+    <text class="step" x="748" y="174">LLM judge</text>
+    <text class="stepsub" x="748" y="196">Checked against</text>
+    <text class="stepsub" x="748" y="214">human labels</text>
+
+    <rect x="960" y="108" width="200" height="122" rx="14" fill="#34D3B4" fill-opacity="0.12" stroke="#34D3B4" stroke-width="1.5"/>
+    <circle cx="986" cy="134" r="13" fill="#34D3B4"/><text class="num" x="986" y="139" text-anchor="middle">5</text>
+    <text class="step" x="978" y="174">Release gate</text>
+    <text class="stepsub" x="978" y="196">v5 passed a 30-trip gate,</text>
+    <text class="stepsub" x="978" y="214">every check at 1.000</text>
+  </g>
+  <g fill="#34D3B4">
+    <path d="M244 169 H258 V163 L267 169 L258 175 V169 Z" stroke="#34D3B4" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M474 169 H488 V163 L497 169 L488 175 V169 Z" stroke="#34D3B4" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M704 169 H718 V163 L727 169 L718 175 V169 Z" stroke="#34D3B4" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M934 169 H948 V163 L957 169 L948 175 V169 Z" stroke="#34D3B4" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- v4 vs v5 table -->
+  <rect x="40" y="250" width="700" height="212" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+  <text class="cardhead" x="64" y="280">Release gate: prompt v4 vs v5 on 100 test cases</text>
+  <text class="colhead" x="64" y="312">CHECK</text>
+  <text class="colhead" x="420" y="312" text-anchor="middle">V4</text>
+  <text class="colhead" x="620" y="312" text-anchor="middle">V5</text>
+  <g stroke="#24406B" stroke-width="1">
+    <line x1="64" y1="322" x2="716" y2="322"/>
+    <line x1="64" y1="366" x2="716" y2="366"/>
+    <line x1="64" y1="410" x2="716" y2="410"/>
+  </g>
+  <text class="rowlbl" x="64" y="351">Output parses</text>
+  <text class="v4" x="420" y="352" text-anchor="middle">96/100</text>
+  <text class="v5" x="620" y="352" text-anchor="middle">99/100</text>
+
+  <text class="rowlbl" x="64" y="395">Hotels exist</text>
+  <text class="v4" x="420" y="396" text-anchor="middle">95/96</text>
+  <text class="v5" x="620" y="396" text-anchor="middle">98/99</text>
+
+  <text class="rowlbl" x="64" y="439">Within budget</text>
+  <text class="v4" x="420" y="440" text-anchor="middle">96/96</text>
+  <text class="v5" x="620" y="440" text-anchor="middle">99/99</text>
+
+  <g stroke="#8FA3C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M498 345 H540 M532 338 L541 345 L532 352"/>
+    <path d="M498 389 H540 M532 382 L541 389 L532 396"/>
+    <path d="M498 433 H540 M532 426 L541 433 L532 440"/>
+  </g>
+
+  <!-- judge agreement card -->
+  <rect x="760" y="250" width="400" height="212" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+  <text class="cardhead" x="784" y="280">LLM judge agreement with human labels</text>
+  <text class="kold" x="784" y="322">0.145</text>
+  <path d="M878 311 H922 M914 304 L923 311 L914 318" stroke="#8FA3C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text class="knew" x="936" y="322">0.515</text>
+  <text class="tick" x="1032" y="322">kappa</text>
+
+  <!-- scale 0..1: x 784..1136 (352px) -->
+  <rect x="784" y="352" width="352" height="10" rx="5" fill="#1C3560"/>
+  <rect x="784" y="352" width="181.3" height="10" rx="5" fill="#34D3B4"/>
+  <circle cx="835" cy="357" r="5" fill="#AFC0DD" stroke="#12264A" stroke-width="2"/>
+  <line x1="995.2" y1="342" x2="995.2" y2="372" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 3"/>
+  <text class="tick" x="1001" y="345">target 0.6</text>
+  <text class="tick" x="784" y="386">0</text>
+  <text class="tick" x="1136" y="386" text-anchor="end">1.0</text>
+
+  <text class="ctext" x="784" y="420">Rose after fixing label definitions.</text>
+  <text class="ctext" x="784" y="442">Below target: monitors, does not gate yet.</text>
+
+  <text class="foot" x="40" y="486">Independent project. 100 synthetic test cases per prompt version.</text>
+</svg>
